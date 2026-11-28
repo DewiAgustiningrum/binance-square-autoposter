@@ -1,5 +1,82 @@
 [
   {
+    "id": "6b69fd0e-ba01-48cf-a669-ea466fbbc1e5",
+    "date": "2026-11-28T20:13:12.634Z",
+    "theme": "leaders-laggards",
+    "text": "$ACE jumped 17.6% to $0.0854, volume about 13.1 M USDT, while $PORTAL plunged 61.1% to $0.01493 on a 53.1 M USDT turnover, a one-day move this big is an outlier. $WLFI also tumbled 51.5% to $0.0175, trading roughly 156.5 M USDT in the last 24 h.",
+    "status": "published",
+    "postId": 393238910172455,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393238910172455?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "c5e830485de7bf89",
+      "sourceSnapshot": {
+        "leaders": [
+          {
+            "symbol": "ACEUSDT",
+            "cashtag": "$ACE",
+            "lastPrice": 0.0854,
+            "priceChangePercent": 17.631,
+            "highPrice": 0.115,
+            "lowPrice": 0.0723,
+            "quoteVolume": 13114819.40304
+          },
+          {
+            "symbol": "SOXLBUSDT",
+            "cashtag": "$SOXLB",
+            "lastPrice": 36.18,
+            "priceChangePercent": 0.64,
+            "highPrice": 36.54,
+            "lowPrice": 34.54,
+            "quoteVolume": 11703290.29086
+          },
+          {
+            "symbol": "TRXUSDT",
+            "cashtag": "$TRX",
+            "lastPrice": 0.3,
+            "priceChangePercent": -0.2,
+            "highPrice": 0.3011,
+            "lowPrice": 0.2987,
+            "quoteVolume": 17222212.86848
+          }
+        ],
+        "laggards": [
+          {
+            "symbol": "PORTALUSDT",
+            "cashtag": "$PORTAL",
+            "lastPrice": 0.01493,
+            "priceChangePercent": -61.079,
+            "highPrice": 0.05619,
+            "lowPrice": 0.01433,
+            "quoteVolume": 53052897.533133
+          },
+          {
+            "symbol": "WLFIUSDT",
+            "cashtag": "$WLFI",
+            "lastPrice": 0.0175,
+            "priceChangePercent": -51.524,
+            "highPrice": 0.0371,
+            "lowPrice": 0.0156,
+            "quoteVolume": 156501255.64871
+          },
+          {
+            "symbol": "TRUMPUSDT",
+            "cashtag": "$TRUMP",
+            "lastPrice": 0.761,
+            "priceChangePercent": -12.023,
+            "highPrice": 0.888,
+            "lowPrice": 0.728,
+            "quoteVolume": 18738834.584817
+          }
+        ]
+      },
+      "sourceFetchedAt": "2026-11-28T20:13:11.807Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "70b70f2a-ca96-4d5c-a73d-1b27de54066e",
     "date": "2026-11-27T21:24:17.371Z",
     "theme": "market-regime",
@@ -1279,30 +1356,6 @@
         }
       ],
       "sourceFetchedAt": "2026-11-12T07:19:51.171Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "d8e41e3e-0524-43c8-b579-4898b06faf76",
-    "date": "2026-11-11T19:40:14.162Z",
-    "theme": "relative-strength",
-    "text": "$ETH is up 0.504% against $BTC, so it's gaining a bit of ground. Meanwhile $BTC rose 1.456% in USD terms, but the median alt in the 24-hour basket nudged 1.973%, the typical alt outpaced Bitcoin. That median covers 19 of the most-traded alts. So overall, alts are leading the pack, while $ETH is tightening its spread versus $BTC.",
-    "status": "published",
-    "postId": 387214601397179,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/387214601397179?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "2af9a9b6955122b4",
-      "sourceSnapshot": {
-        "ethBtcPrice": 0.02794,
-        "ethBtcChangePercent": 0.504,
-        "btcChangePercent": 1.456,
-        "altsMedianChangePercent": 1.973,
-        "altsCount": 19
-      },
-      "sourceFetchedAt": "2026-11-11T19:40:13.475Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
