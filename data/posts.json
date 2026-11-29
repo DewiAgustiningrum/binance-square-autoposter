@@ -1,5 +1,33 @@
 [
   {
+    "id": "21097d99-2158-4a37-9337-d890afc31c61",
+    "date": "2026-11-29T07:36:55.690Z",
+    "theme": "breakout-watch",
+    "text": "$WLFI is sitting at $0.0175 after a 12% drop. Its 24-hour swing hit about 36.6%, which is roughly 58% wider than the typical week-long range. That's a noticeably wider move compared to its norm.",
+    "status": "published",
+    "postId": 393406940827101,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393406940827101?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "23b233a2553b86fe",
+      "sourceSnapshot": [
+        {
+          "symbol": "WLFIUSDT",
+          "cashtag": "$WLFI",
+          "lastPrice": 0.0175,
+          "priceChangePercent": -12.06,
+          "last24hRangePct": 36.57142857142857,
+          "avgRangePct": 23.172385020708877,
+          "ratio": 1.578233252155319
+        }
+      ],
+      "sourceFetchedAt": "2026-11-29T07:36:55.139Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "6b69fd0e-ba01-48cf-a669-ea466fbbc1e5",
     "date": "2026-11-28T20:13:12.634Z",
     "theme": "leaders-laggards",
@@ -1319,43 +1347,6 @@
         "leadership": "in-line"
       },
       "sourceFetchedAt": "2026-11-12T20:00:06.560Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "b6e584c2-3390-4a95-9c07-2dddabd276e5",
-    "date": "2026-11-12T07:19:52.037Z",
-    "theme": "breakout-watch",
-    "text": "$PEPE swung hard, its 24-hour range about 145% wider than usual, roughly two-and-a-half times its typical daily swing. The token dropped 15.37% and finished around $0.00000446.\n\n$NVDAB also broke out of its norm, moving about 113% beyond its average range, so a little over double what you'd expect in a day. It slid 6.226% to end near $161.3.\n\nBoth memes and meme-stocks saw their volatility spike well past the week-long average. The data shows $PEPE's range hit 19.06% versus a 7.78% norm, while $NVDAB's hit 14.49% versus a 6.79% norm.",
-    "status": "published",
-    "postId": 387386543113302,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/387386543113302?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "c652aa5117161c97",
-      "sourceSnapshot": [
-        {
-          "symbol": "PEPEUSDT",
-          "cashtag": "$PEPE",
-          "lastPrice": 0.00000446,
-          "priceChangePercent": -15.37,
-          "last24hRangePct": 19.05829596412557,
-          "avgRangePct": 7.78272673833984,
-          "ratio": 2.4487941829229585
-        },
-        {
-          "symbol": "NVDABUSDT",
-          "cashtag": "$NVDAB",
-          "lastPrice": 161.3,
-          "priceChangePercent": -6.226,
-          "last24hRangePct": 14.491225894462703,
-          "avgRangePct": 6.794266029298262,
-          "ratio": 2.1328611261280583
-        }
-      ],
-      "sourceFetchedAt": "2026-11-12T07:19:51.171Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
