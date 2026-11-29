@@ -1,5 +1,51 @@
 [
   {
+    "id": "56caad99-8149-4928-9867-d85970deaae5",
+    "date": "2026-11-29T20:38:07.431Z",
+    "theme": "quiet-movers",
+    "text": "$SOXLB is sitting at $39.36 and its 24-hour swing was about 52% tighter than its weekly norm. $NEAR held steady around $2.98, moving roughly 27% less than usual. $XRP barely budged, last at $0.9437, with a range about 21% tighter than its typical day. All three logged positive price changes: +9.1% for $SOXLB, +1.6% for $NEAR and +0.8% for $XRP.",
+    "status": "published",
+    "postId": 393598927092814,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393598927092814?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "44ace05813267a2a",
+      "sourceSnapshot": [
+        {
+          "symbol": "SOXLBUSDT",
+          "cashtag": "$SOXLB",
+          "lastPrice": 39.36,
+          "priceChangePercent": 9.121,
+          "last24hRangePct": 9.606099110546381,
+          "avgRangePct": 19.904618789161542,
+          "ratio": 0.48260653531215036
+        },
+        {
+          "symbol": "NEARUSDT",
+          "cashtag": "$NEAR",
+          "lastPrice": 2.98,
+          "priceChangePercent": 1.637,
+          "last24hRangePct": 5.973154362416105,
+          "avgRangePct": 8.2328001078811,
+          "ratio": 0.7255313239900141
+        },
+        {
+          "symbol": "XRPUSDT",
+          "cashtag": "$XRP",
+          "lastPrice": 0.9437,
+          "priceChangePercent": 0.769,
+          "last24hRangePct": 4.344601038465618,
+          "avgRangePct": 5.501400548957432,
+          "ratio": 0.7897263614606215
+        }
+      ],
+      "sourceFetchedAt": "2026-11-29T20:38:06.700Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "21097d99-2158-4a37-9337-d890afc31c61",
     "date": "2026-11-29T07:36:55.690Z",
     "theme": "breakout-watch",
@@ -1320,33 +1366,6 @@
         }
       ],
       "sourceFetchedAt": "2026-11-13T19:48:14.068Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "d42fca93-1861-477d-8d24-5300f974e4bc",
-    "date": "2026-11-12T20:00:07.222Z",
-    "theme": "market-regime",
-    "text": "$BTC slipped 3.64% in the last 24 h. The alt universe went even lower, with the median down 3.95% and 95% of the 19 coins losing ground, only 5% managed to stay up. That's a pretty broad drop across the board. $BTC held up about the same as the typical alt, falling just a hair less. The typical alt swung a 7.6% high-low range today.",
-    "status": "published",
-    "postId": 387573382433476,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/387573382433476?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "a883c7d055211897",
-      "sourceSnapshot": {
-        "btcChangePercent": -3.64,
-        "altsMedianChangePercent": -3.95,
-        "altsCount": 19,
-        "breadthUpPct": 5,
-        "breadthDownPct": 95,
-        "medianRangePct": 7.6,
-        "direction": "broad-down",
-        "leadership": "in-line"
-      },
-      "sourceFetchedAt": "2026-11-12T20:00:06.560Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
