@@ -1,5 +1,29 @@
 [
   {
+    "id": "e7ed6f72-24b4-45ca-8fbc-2d05aa3554b3",
+    "date": "2026-11-30T08:35:02.993Z",
+    "theme": "relative-strength",
+    "text": "$ETH is gaining a touch on $BTC, up 0.614% in BTC terms while $BTC itself rose 1.161% in USD. The median alt in the 24-hour basket outpaced $BTC, climbing 2.134% across 19 coins. So $BTC beat the broad market but still lagged the typical alt, and $ETH is tightening the gap against $BTC. Concrete: $ETH/BTC is now 0.02787.",
+    "status": "published",
+    "postId": 393775119170994,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/393775119170994?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "59300b6737ef995a",
+      "sourceSnapshot": {
+        "ethBtcPrice": 0.02787,
+        "ethBtcChangePercent": 0.614,
+        "btcChangePercent": 1.161,
+        "altsMedianChangePercent": 2.134,
+        "altsCount": 19
+      },
+      "sourceFetchedAt": "2026-11-30T08:35:02.233Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "56caad99-8149-4928-9867-d85970deaae5",
     "date": "2026-11-29T20:38:07.431Z",
     "theme": "quiet-movers",
@@ -1329,43 +1353,6 @@
         ]
       },
       "sourceFetchedAt": "2026-11-14T18:12:18.669Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "d3135336-0d2c-4fef-b593-1ceb180bbb52",
-    "date": "2026-11-13T19:48:14.858Z",
-    "theme": "quiet-movers",
-    "text": "$PEPE barely budged, trading around $0.00000446. Its 24-hour swing was about a third tighter than the week's norm, sitting at 6.28% versus the usual 10.24%.\n\n$SPCXB held steady near $139.9, down a hair-line 1.28%. The day's range was 4.32%, roughly 26% tighter than its average 5.84% swing.",
-    "status": "published",
-    "postId": 387924358996939,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/387924358996939?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "396c5a7c77e62312",
-      "sourceSnapshot": [
-        {
-          "symbol": "PEPEUSDT",
-          "cashtag": "$PEPE",
-          "lastPrice": 0.00000446,
-          "priceChangePercent": 0.225,
-          "last24hRangePct": 6.278026905829594,
-          "avgRangePct": 10.240157749089699,
-          "ratio": 0.613079120425433
-        },
-        {
-          "symbol": "SPCXBUSDT",
-          "cashtag": "$SPCXB",
-          "lastPrice": 139.9,
-          "priceChangePercent": -1.277,
-          "last24hRangePct": 4.316752429959992,
-          "avgRangePct": 5.838785110063612,
-          "ratio": 0.7393237374877395
-        }
-      ],
-      "sourceFetchedAt": "2026-11-13T19:48:14.068Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
