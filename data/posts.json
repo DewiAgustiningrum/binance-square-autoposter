@@ -1,5 +1,32 @@
 [
   {
+    "id": "e8ca61b5-626a-4b62-8c19-28a40ff49af3",
+    "date": "2026-12-03T07:38:15.725Z",
+    "theme": "market-regime",
+    "text": "$BTC fell 5.87% in the last 24 h. The alt crowd took a hit too, median alt down 5.21% and 74% of the 19 alts were lower, while only 21% managed to rise. That's a pretty broad sell-off. The typical alt's range was about 8.94% from high to low, so they were moving around a decent amount.\n\nOverall the drop was fairly uniform across the market, and $BTC held up about the same as the median alt, neither side really out-performed the other.\n\nBottom line: a broad decline with $BTC and the median alt moving in lockstep, and most alts sliding down.",
+    "status": "published",
+    "postId": 394822845604671,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/394822845604671?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "2a202315a82f1a24",
+      "sourceSnapshot": {
+        "btcChangePercent": -5.87,
+        "altsMedianChangePercent": -5.21,
+        "altsCount": 19,
+        "breadthUpPct": 21,
+        "breadthDownPct": 74,
+        "medianRangePct": 8.94,
+        "direction": "broad-down",
+        "leadership": "in-line"
+      },
+      "sourceFetchedAt": "2026-12-03T07:38:15.110Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "e7ed6f72-24b4-45ca-8fbc-2d05aa3554b3",
     "date": "2026-11-30T08:35:02.993Z",
     "theme": "relative-strength",
@@ -1276,83 +1303,6 @@
         }
       ],
       "sourceFetchedAt": "2026-11-14T22:30:34.002Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "b78f0f72-c90f-400f-a15d-355564b0d19d",
-    "date": "2026-11-14T18:12:19.260Z",
-    "theme": "leaders-laggards",
-    "text": "$NVDAB barely slipped, down 0.93% to $159.49, while $TRX gave up 1.92% and sits at $0.307. On the other side $SHELL tanked hard, down 16.81% to $0.02618. Volume's still hefty, $NVDAB moved over 31.7 M USDT and $SHELL churned about 35.6 M USDT.",
-    "status": "published",
-    "postId": 388254679403650,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/388254679403650?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "8a971048dca40be6",
-      "sourceSnapshot": {
-        "leaders": [
-          {
-            "symbol": "NVDABUSDT",
-            "cashtag": "$NVDAB",
-            "lastPrice": 159.49,
-            "priceChangePercent": -0.926,
-            "highPrice": 163.37,
-            "lowPrice": 159.1,
-            "quoteVolume": 31726121.48996
-          },
-          {
-            "symbol": "TRXUSDT",
-            "cashtag": "$TRX",
-            "lastPrice": 0.307,
-            "priceChangePercent": -1.917,
-            "highPrice": 0.314,
-            "lowPrice": 0.3069,
-            "quoteVolume": 28857679.21719
-          },
-          {
-            "symbol": "SPCXBUSDT",
-            "cashtag": "$SPCXB",
-            "lastPrice": 135.07,
-            "priceChangePercent": -2.827,
-            "highPrice": 140.36,
-            "lowPrice": 134.54,
-            "quoteVolume": 25145022.69021
-          }
-        ],
-        "laggards": [
-          {
-            "symbol": "SHELLUSDT",
-            "cashtag": "$SHELL",
-            "lastPrice": 0.02618,
-            "priceChangePercent": -16.81,
-            "highPrice": 0.05163,
-            "lowPrice": 0.02578,
-            "quoteVolume": 35573373.707644
-          },
-          {
-            "symbol": "UNIUSDT",
-            "cashtag": "$UNI",
-            "lastPrice": 5.014,
-            "priceChangePercent": -12.77,
-            "highPrice": 5.893,
-            "lowPrice": 4.913,
-            "quoteVolume": 53139718.55296
-          },
-          {
-            "symbol": "ENAUSDT",
-            "cashtag": "$ENA",
-            "lastPrice": 0.1194,
-            "priceChangePercent": -11.882,
-            "highPrice": 0.1377,
-            "lowPrice": 0.1181,
-            "quoteVolume": 28963324.84406
-          }
-        ]
-      },
-      "sourceFetchedAt": "2026-11-14T18:12:18.669Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
