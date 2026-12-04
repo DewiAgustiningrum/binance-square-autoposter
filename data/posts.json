@@ -1,5 +1,51 @@
 [
   {
+    "id": "13312ef4-ff63-4c91-8ad3-f3b8c16ec238",
+    "date": "2026-12-04T07:59:35.757Z",
+    "theme": "tokenized-stocks",
+    "text": "$CBRSB slipped to 117.24 USDT, down 4.946% in 24 h, that's the biggest absolute move among the three. $TSLAB held near its low of 413.12 USDT, trading at 413.76 USDT after a 2.704% dip, still within a tight 4.26% range. Meanwhile Sandisk's token $SNDKB actually rose, up 3.795% to 95.17 USDT, and its 24 h swing hit the widest band at 19.76% while pulling in 16,825,908 USDT of volume. The $SNDKB volume tops the three.",
+    "status": "published",
+    "postId": 395181983754632,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/395181983754632?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "e7808017d8b65f96",
+      "sourceSnapshot": [
+        {
+          "cashtag": "$CBRSB",
+          "name": "Cerebras",
+          "lastPriceUSDT": 117.24,
+          "priceChangePercent": -4.946,
+          "highPrice": 131.27,
+          "lowPrice": 116.33,
+          "volumeUSDT": 1810083
+        },
+        {
+          "cashtag": "$TSLAB",
+          "name": "Tesla",
+          "lastPriceUSDT": 413.76,
+          "priceChangePercent": -2.704,
+          "highPrice": 430.76,
+          "lowPrice": 413.12,
+          "volumeUSDT": 3995329
+        },
+        {
+          "cashtag": "$SNDKB",
+          "name": "Sandisk",
+          "lastPriceUSDT": 95.17,
+          "priceChangePercent": 3.795,
+          "highPrice": 107.81,
+          "lowPrice": 89,
+          "volumeUSDT": 16825908
+        }
+      ],
+      "sourceFetchedAt": "2026-12-04T07:59:34.914Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "e8ca61b5-626a-4b62-8c19-28a40ff49af3",
     "date": "2026-12-03T07:38:15.725Z",
     "theme": "market-regime",
@@ -1257,52 +1303,6 @@
         }
       ],
       "sourceFetchedAt": "2026-11-15T06:42:31.137Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "89b50e78-feca-420c-b2f0-db174842cfb5",
-    "date": "2026-11-14T22:30:35.234Z",
-    "theme": "tokenized-stocks",
-    "text": "$CRCLB slid to 55.92 USDT, down 9.63% in 24 h, after hitting a high of 62 USDT and a low of 55.25 USDT. The token's range was the widest at 12.07%, and it moved the most in absolute terms among the three.\n\nNvidia's bStock, $NVDAB, nudged lower to 159.13 USDT, a 1.47% dip, trading between 156.01 USDT and 162.82 USDT. It pulled the biggest USDT volume, about 25.6 million.\n\nMicron's $MUB held near 753 USDT, down 1.78% with a 3.86% range, low of 739.39 USDT and high of 768.46 USDT. Volume was 3.6 million USDT.",
-    "status": "published",
-    "postId": 388318149987291,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/388318149987291?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "65259faab2619969",
-      "sourceSnapshot": [
-        {
-          "cashtag": "$CRCLB",
-          "name": "Circle",
-          "lastPriceUSDT": 55.92,
-          "priceChangePercent": -9.632,
-          "highPrice": 62,
-          "lowPrice": 55.25,
-          "volumeUSDT": 13290351
-        },
-        {
-          "cashtag": "$MUB",
-          "name": "Micron",
-          "lastPriceUSDT": 753.09,
-          "priceChangePercent": -1.778,
-          "highPrice": 768.46,
-          "lowPrice": 739.39,
-          "volumeUSDT": 3607957
-        },
-        {
-          "cashtag": "$NVDAB",
-          "name": "Nvidia",
-          "lastPriceUSDT": 159.13,
-          "priceChangePercent": -1.474,
-          "highPrice": 162.82,
-          "lowPrice": 156.01,
-          "volumeUSDT": 25608461
-        }
-      ],
-      "sourceFetchedAt": "2026-11-14T22:30:34.002Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
