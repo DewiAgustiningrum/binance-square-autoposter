@@ -1,5 +1,82 @@
 [
   {
+    "id": "ec6710f7-bc67-438f-88d3-5b59db38c504",
+    "date": "2026-12-04T20:56:39.384Z",
+    "theme": "leaders-laggards",
+    "text": "$ZEC jumped 3.2% to $963, hitting a high of $979.78, while $SOXLB plunged 19.3% down to $38.22 after sliding from $49.85. Meanwhile $HYPE slipped 1.9% to $63.2, barely touching its $67.07 peak. Volume's still hefty, $ZEC traded about $374 M, $SOXLB around $68 M, $HYPE roughly $82 M.",
+    "status": "published",
+    "postId": 395372954903588,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/395372954903588?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "355598007587bf0f",
+      "sourceSnapshot": {
+        "leaders": [
+          {
+            "symbol": "ZECUSDT",
+            "cashtag": "$ZEC",
+            "lastPrice": 963,
+            "priceChangePercent": 3.223,
+            "highPrice": 979.78,
+            "lowPrice": 868.09,
+            "quoteVolume": 374307917.69462
+          },
+          {
+            "symbol": "HYPEUSDT",
+            "cashtag": "$HYPE",
+            "lastPrice": 63.2,
+            "priceChangePercent": -1.924,
+            "highPrice": 67.07,
+            "lowPrice": 60.7,
+            "quoteVolume": 81662566.3372
+          },
+          {
+            "symbol": "ADAUSDT",
+            "cashtag": "$ADA",
+            "lastPrice": 0.1349,
+            "priceChangePercent": -3.505,
+            "highPrice": 0.1443,
+            "lowPrice": 0.1318,
+            "quoteVolume": 30900529.6059
+          }
+        ],
+        "laggards": [
+          {
+            "symbol": "SOXLBUSDT",
+            "cashtag": "$SOXLB",
+            "lastPrice": 38.22,
+            "priceChangePercent": -19.282,
+            "highPrice": 49.85,
+            "lowPrice": 37.06,
+            "quoteVolume": 68194484.73318
+          },
+          {
+            "symbol": "KORUBUSDT",
+            "cashtag": "$KORUB",
+            "lastPrice": 7.61,
+            "priceChangePercent": -14.686,
+            "highPrice": 9.37,
+            "lowPrice": 7.07,
+            "quoteVolume": 43794852.5045
+          },
+          {
+            "symbol": "STRKUSDT",
+            "cashtag": "$STRK",
+            "lastPrice": 0.03279,
+            "priceChangePercent": -10.654,
+            "highPrice": 0.03875,
+            "lowPrice": 0.03032,
+            "quoteVolume": 33608531.9902812
+          }
+        ]
+      },
+      "sourceFetchedAt": "2026-12-04T20:56:38.629Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "13312ef4-ff63-4c91-8ad3-f3b8c16ec238",
     "date": "2026-12-04T07:59:35.757Z",
     "theme": "tokenized-stocks",
@@ -1257,52 +1334,6 @@
         "leadership": "in-line"
       },
       "sourceFetchedAt": "2026-11-15T18:55:18.170Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "8cde595b-e35d-484a-8594-3c1454cd5e19",
-    "date": "2026-11-15T06:42:31.681Z",
-    "theme": "breakout-watch",
-    "text": "$DOGE swung hard, its 24-hour range about 2.6 times its usual spread and the token dropped 8.03% to $0.05795.\n\n$HYPE was next, covering roughly 2.4 times its typical daily swing and slid 6.12% to $65.36.\n\n$BNB also broke out, moving about 2.37 times wider than normal and fell 4.35% to $591.65.\n\nAll three posted ranges well over double their week-average.",
-    "status": "published",
-    "postId": 388439050730475,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/388439050730475?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "33e9721efe984b89",
-      "sourceSnapshot": [
-        {
-          "symbol": "DOGEUSDT",
-          "cashtag": "$DOGE",
-          "lastPrice": 0.05795,
-          "priceChangePercent": -8.03,
-          "last24hRangePct": 13.615185504745472,
-          "avgRangePct": 5.261409762285603,
-          "ratio": 2.5877447528114432
-        },
-        {
-          "symbol": "HYPEUSDT",
-          "cashtag": "$HYPE",
-          "lastPrice": 65.36,
-          "priceChangePercent": -6.119,
-          "last24hRangePct": 15.208078335373312,
-          "avgRangePct": 6.261464005467524,
-          "ratio": 2.428837460711039
-        },
-        {
-          "symbol": "BNBUSDT",
-          "cashtag": "$BNB",
-          "lastPrice": 591.65,
-          "priceChangePercent": -4.347,
-          "last24hRangePct": 9.26883683196431,
-          "avgRangePct": 3.9031109048576473,
-          "ratio": 2.3747305823231173
-        }
-      ],
-      "sourceFetchedAt": "2026-11-15T06:42:31.137Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
