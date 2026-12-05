@@ -1,5 +1,51 @@
 [
   {
+    "id": "aa5e3bd2-9a1f-4cd8-8433-77d77b3fc552",
+    "date": "2026-12-05T07:56:53.904Z",
+    "theme": "breakout-watch",
+    "text": "$BNB slid to $442.98, down 11.68% in 24 h. Its price swung about 5.7 times its typical daily range, a 25.7% spread versus the usual 4.5%.\n\n$DOGE is sitting at $0.04624 after a 16.38% drop. It bounced around a 29.3% band, roughly 5.2 times what you'd expect in a normal day.\n\n$XRP ended the session at $0.7462, off 9.96%. The token's range hit 25.3%, nearly 5 times its average 5.1% swing.",
+    "status": "published",
+    "postId": 395535216065892,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/395535216065892?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "0172c9dd48daa7dc",
+      "sourceSnapshot": [
+        {
+          "symbol": "BNBUSDT",
+          "cashtag": "$BNB",
+          "lastPrice": 442.98,
+          "priceChangePercent": -11.681,
+          "last24hRangePct": 25.701514775266954,
+          "avgRangePct": 4.497465298801048,
+          "ratio": 5.71466661057253
+        },
+        {
+          "symbol": "DOGEUSDT",
+          "cashtag": "$DOGE",
+          "lastPrice": 0.04624,
+          "priceChangePercent": -16.383,
+          "last24hRangePct": 29.31891891891891,
+          "avgRangePct": 5.676963408608474,
+          "ratio": 5.164542521880638
+        },
+        {
+          "symbol": "XRPUSDT",
+          "cashtag": "$XRP",
+          "lastPrice": 0.7462,
+          "priceChangePercent": -9.955,
+          "last24hRangePct": 25.274725274725274,
+          "avgRangePct": 5.082663905927028,
+          "ratio": 4.972731965466329
+        }
+      ],
+      "sourceFetchedAt": "2026-12-05T07:56:53.068Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "ec6710f7-bc67-438f-88d3-5b59db38c504",
     "date": "2026-12-04T20:56:39.384Z",
     "theme": "leaders-laggards",
@@ -1307,33 +1353,6 @@
         }
       ],
       "sourceFetchedAt": "2026-11-16T06:40:47.601Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "ccef39f2-8610-4a1e-a6d4-ba4e2cdef8ec",
-    "date": "2026-11-15T18:55:18.766Z",
-    "theme": "market-regime",
-    "text": "$BTC slipped 1.36% in the last 24 h. The alt crowd also fell, with the median down 0.76% and 63% of them in the red. Most alts (19 of them) moved lower, but it wasn't a clean sweep, 37% managed to stay up. The typical alt's 24-hour range was about 9.2%. $BTC held up about the same as the median alt, so neither side really out-performed. All in all, a mixed-direction day with a clear tilt toward downside across the board.",
-    "status": "published",
-    "postId": 388619139313683,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/388619139313683?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "30ae7f4850081276",
-      "sourceSnapshot": {
-        "btcChangePercent": -1.36,
-        "altsMedianChangePercent": -0.76,
-        "altsCount": 19,
-        "breadthUpPct": 37,
-        "breadthDownPct": 63,
-        "medianRangePct": 9.2,
-        "direction": "mixed",
-        "leadership": "in-line"
-      },
-      "sourceFetchedAt": "2026-11-15T18:55:18.170Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
