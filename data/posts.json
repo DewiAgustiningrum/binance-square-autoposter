@@ -1,5 +1,51 @@
 [
   {
+    "id": "3b13e424-d645-40d7-b26d-f73b15e5dbe3",
+    "date": "2026-12-05T20:37:01.320Z",
+    "theme": "breakout-watch",
+    "text": "$DOGE went crazy, its 24-hour swing hit about 28 % while it usually sits near 6 %, that's roughly 4½ times the normal range.\n\n$ETH also broke out, moving over 22 % in a day versus a typical 6 % swing, so it's almost 4 times wider than usual.\n\n$BNB wasn't far behind, trading a 19 % range compared with its 5.8 % average, about 3.3 times the norm.\n\nAll three spiked far beyond their weekly averages in the last 24 hours.",
+    "status": "published",
+    "postId": 395722023667556,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/395722023667556?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "6dd0b7a4d6f8e1c1",
+      "sourceSnapshot": [
+        {
+          "symbol": "DOGEUSDT",
+          "cashtag": "$DOGE",
+          "lastPrice": 0.04415,
+          "priceChangePercent": -18.043,
+          "last24hRangePct": 28.289920724801814,
+          "avgRangePct": 6.194839141296961,
+          "ratio": 4.566691738000317
+        },
+        {
+          "symbol": "ETHUSDT",
+          "cashtag": "$ETH",
+          "lastPrice": 1319.12,
+          "priceChangePercent": -14.373,
+          "last24hRangePct": 22.833404087573538,
+          "avgRangePct": 6.020951148729688,
+          "ratio": 3.792325086774865
+        },
+        {
+          "symbol": "BNBUSDT",
+          "cashtag": "$BNB",
+          "lastPrice": 424.31,
+          "priceChangePercent": -11.58,
+          "last24hRangePct": 19.245363060026875,
+          "avgRangePct": 5.819024307093733,
+          "ratio": 3.3073178671148775
+        }
+      ],
+      "sourceFetchedAt": "2026-12-05T20:37:00.645Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "aa5e3bd2-9a1f-4cd8-8433-77d77b3fc552",
     "date": "2026-12-05T07:56:53.904Z",
     "theme": "breakout-watch",
@@ -1307,52 +1353,6 @@
         ]
       },
       "sourceFetchedAt": "2026-11-16T22:13:19.095Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "9cf07caf-f167-4f88-87be-eb151d981f1b",
-    "date": "2026-11-16T06:40:48.222Z",
-    "theme": "quiet-movers",
-    "text": "$BNB barely budged, trading around $590.6. Its 24-hour swing was about 49% tighter than usual, so the market was pretty calm for BNB.\n\n$ZEC slipped a touch to $890.19, down 0.2% in the last day. The daily range came in roughly 48% narrower than its typical week-long volatility.\n\n$NEAR held steady near $3.151, up a half percent. Its price window was also about 48% tighter than the norm.",
-    "status": "published",
-    "postId": 388792520222607,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/388792520222607?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "df7cd49f6793157b",
-      "sourceSnapshot": [
-        {
-          "symbol": "BNBUSDT",
-          "cashtag": "$BNB",
-          "lastPrice": 590.6,
-          "priceChangePercent": -0.058,
-          "last24hRangePct": 2.5854624879361987,
-          "avgRangePct": 5.1182142555819725,
-          "ratio": 0.505149327251486
-        },
-        {
-          "symbol": "ZECUSDT",
-          "cashtag": "$ZEC",
-          "lastPrice": 890.19,
-          "priceChangePercent": -0.209,
-          "last24hRangePct": 6.2999820289334085,
-          "avgRangePct": 12.211650461442135,
-          "ratio": 0.5158993085189741
-        },
-        {
-          "symbol": "NEARUSDT",
-          "cashtag": "$NEAR",
-          "lastPrice": 3.151,
-          "priceChangePercent": 0.51,
-          "last24hRangePct": 4.823865439543007,
-          "avgRangePct": 9.332889428474546,
-          "ratio": 0.516867308512779
-        }
-      ],
-      "sourceFetchedAt": "2026-11-16T06:40:47.601Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
