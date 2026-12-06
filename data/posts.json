@@ -1,5 +1,42 @@
 [
   {
+    "id": "f6189018-bc11-425e-86b2-177b570a9057",
+    "date": "2026-12-06T20:38:21.832Z",
+    "theme": "quiet-movers",
+    "text": "$ZEC is sitting at $839.03, up about 1.23% in the last 24 h. Its daily swing was roughly 42% tighter than usual, so the price stayed in a narrower band than the week before.\n\n$NEAR traded around $2.974 and jumped 7.44% today. The token's range was about 26% tighter than its typical 7-day swing, meaning it moved less wildly than it normally does.\n\nBoth coins showed a somewhat tighter range, with $ZEC's spread at 9.18% and $NEAR's at 9.68% for the day.",
+    "status": "published",
+    "postId": 396076247448355,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/396076247448355?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "9c8288cfeac7c729",
+      "sourceSnapshot": [
+        {
+          "symbol": "ZECUSDT",
+          "cashtag": "$ZEC",
+          "lastPrice": 839.03,
+          "priceChangePercent": 1.231,
+          "last24hRangePct": 9.178456074276246,
+          "avgRangePct": 15.81418585252344,
+          "ratio": 0.5803938413188471
+        },
+        {
+          "symbol": "NEARUSDT",
+          "cashtag": "$NEAR",
+          "lastPrice": 2.974,
+          "priceChangePercent": 7.442,
+          "last24hRangePct": 9.683927370544728,
+          "avgRangePct": 13.071944655169458,
+          "ratio": 0.7408176538381458
+        }
+      ],
+      "sourceFetchedAt": "2026-12-06T20:38:21.023Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "d440c701-05e3-47b3-bdf4-5f031d1809c1",
     "date": "2026-12-06T07:43:05.783Z",
     "theme": "market-regime",
@@ -1279,30 +1316,6 @@
         }
       ],
       "sourceFetchedAt": "2026-11-17T21:00:08.542Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "a76ac6b0-694c-46b4-adf5-042436da3e14",
-    "date": "2026-11-17T08:01:19.171Z",
-    "theme": "relative-strength",
-    "text": "$ETH is gaining on $BTC, up 1.07% in the BTC pair. Meanwhile $BTC slipped 0.36% over 24 h, while the median alt in the 19-coin basket rose about 0.30%. So the typical alt outperformed Bitcoin, but ETH is still pulling ahead of BTC directly.",
-    "status": "published",
-    "postId": 389166202222109,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/389166202222109?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "4de4805d65b05e0e",
-      "sourceSnapshot": {
-        "ethBtcPrice": 0.02832,
-        "ethBtcChangePercent": 1.071,
-        "btcChangePercent": -0.36,
-        "altsMedianChangePercent": 0.302,
-        "altsCount": 19
-      },
-      "sourceFetchedAt": "2026-11-17T08:01:18.446Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
