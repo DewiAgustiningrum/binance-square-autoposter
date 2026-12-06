@@ -1,5 +1,32 @@
 [
   {
+    "id": "d440c701-05e3-47b3-bdf4-5f031d1809c1",
+    "date": "2026-12-06T07:43:05.783Z",
+    "theme": "market-regime",
+    "text": "$BTC slipped 2.14% in the last 24 h. Meanwhile the median alt actually rose 0.24%, so the typical alt held up better than Bitcoin.\n\n58% of the 19 alts we're watching were up versus 42% down, so most alts were gaining even though the market was mixed.\n\nThe typical alt's 24-hour high-low swing was 11.49%.\n\nAll in all, Bitcoin took the hit while the broader alt crowd managed to stay afloat and even push a bit higher.",
+    "status": "published",
+    "postId": 395885717421622,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/395885717421622?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "2640affb0dc40d55",
+      "sourceSnapshot": {
+        "btcChangePercent": -2.14,
+        "altsMedianChangePercent": 0.24,
+        "altsCount": 19,
+        "breadthUpPct": 58,
+        "breadthDownPct": 42,
+        "medianRangePct": 11.49,
+        "direction": "mixed",
+        "leadership": "alts-ahead"
+      },
+      "sourceFetchedAt": "2026-12-06T07:43:05.161Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "3b13e424-d645-40d7-b26d-f73b15e5dbe3",
     "date": "2026-12-05T20:37:01.320Z",
     "theme": "breakout-watch",
@@ -1276,83 +1303,6 @@
         "altsCount": 19
       },
       "sourceFetchedAt": "2026-11-17T08:01:18.446Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "9c53510f-e863-4624-8d8c-d0354a20b8f4",
-    "date": "2026-11-16T22:13:19.821Z",
-    "theme": "leaders-laggards",
-    "text": "$ASTER jumped 8.632% to $0.5701, trading near its high of $0.5768, while $HYPE nudged up 4.424% to $70.81 and stayed just under its peak. On the flip side, $SOXLB slid 13.999% down to $48.84, hitting a low of $48.20. $SOXLB's 24-hour drop was the steepest among the trio.",
-    "status": "published",
-    "postId": 389021698009116,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/389021698009116?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "9ab24633361446a6",
-      "sourceSnapshot": {
-        "leaders": [
-          {
-            "symbol": "ASTERUSDT",
-            "cashtag": "$ASTER",
-            "lastPrice": 0.5701,
-            "priceChangePercent": 8.632,
-            "highPrice": 0.5768,
-            "lowPrice": 0.4894,
-            "quoteVolume": 29164712.16859
-          },
-          {
-            "symbol": "HYPEUSDT",
-            "cashtag": "$HYPE",
-            "lastPrice": 70.81,
-            "priceChangePercent": 4.424,
-            "highPrice": 71.05,
-            "lowPrice": 64.84,
-            "quoteVolume": 61492639.43593
-          },
-          {
-            "symbol": "PEPEUSDT",
-            "cashtag": "$PEPE",
-            "lastPrice": 0.00000393,
-            "priceChangePercent": 1.289,
-            "highPrice": 0.00000395,
-            "lowPrice": 0.00000371,
-            "quoteVolume": 32574361.72013796
-          }
-        ],
-        "laggards": [
-          {
-            "symbol": "SOXLBUSDT",
-            "cashtag": "$SOXLB",
-            "lastPrice": 48.84,
-            "priceChangePercent": -13.999,
-            "highPrice": 59.23,
-            "lowPrice": 48.2,
-            "quoteVolume": 71970882.34828
-          },
-          {
-            "symbol": "SNDKBUSDT",
-            "cashtag": "$SNDKB",
-            "lastPrice": 814.24,
-            "priceChangePercent": -5.662,
-            "highPrice": 885.49,
-            "lowPrice": 800,
-            "quoteVolume": 25047106.905964
-          },
-          {
-            "symbol": "MUBUSDT",
-            "cashtag": "$MUB",
-            "lastPrice": 722.65,
-            "priceChangePercent": -5.635,
-            "highPrice": 792.84,
-            "lowPrice": 717.27,
-            "quoteVolume": 42146406.49312
-          }
-        ]
-      },
-      "sourceFetchedAt": "2026-11-16T22:13:19.095Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
