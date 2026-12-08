@@ -1,5 +1,51 @@
 [
   {
+    "id": "c267e22b-8743-44e7-a6f8-bec85d8d49c8",
+    "date": "2026-12-08T18:40:08.127Z",
+    "theme": "tokenized-stocks",
+    "text": "$NVDAB is holding near $130.98, up 0.76% on the day. The tokenized stock nudged from a low of 128.87 to a high of 134.69, and it pulled in the biggest 24-hour USDT volume at 63,574,830.\n\n$TSLAB slipped to $358.3, down 2.31%. It swung between 352.3 and 370.89, marking the largest absolute price move among the three.\n\n$SNDKB fell to $88.99, a 2.23% drop. Its 24-hour range was the widest at 9.11%, trading between 86.08 and 94.19 with 9,421,581 USDT changing hands.",
+    "status": "published",
+    "postId": 396754980132582,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/396754980132582?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "977403fb7104aaae",
+      "sourceSnapshot": [
+        {
+          "cashtag": "$NVDAB",
+          "name": "Nvidia",
+          "lastPriceUSDT": 130.98,
+          "priceChangePercent": 0.762,
+          "highPrice": 134.69,
+          "lowPrice": 128.87,
+          "volumeUSDT": 63574830
+        },
+        {
+          "cashtag": "$SNDKB",
+          "name": "Sandisk",
+          "lastPriceUSDT": 88.99,
+          "priceChangePercent": -2.23,
+          "highPrice": 94.19,
+          "lowPrice": 86.08,
+          "volumeUSDT": 9421581
+        },
+        {
+          "cashtag": "$TSLAB",
+          "name": "Tesla",
+          "lastPriceUSDT": 358.3,
+          "priceChangePercent": -2.307,
+          "highPrice": 370.89,
+          "lowPrice": 352.3,
+          "volumeUSDT": 3957827
+        }
+      ],
+      "sourceFetchedAt": "2026-12-08T18:40:06.938Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "1e3476b2-5f3a-4039-b6fb-f2b2db7649fc",
     "date": "2026-12-08T02:12:08.838Z",
     "theme": "relative-strength",
@@ -1297,52 +1343,6 @@
         "leadership": "in-line"
       },
       "sourceFetchedAt": "2026-11-19T20:43:34.895Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "2a86758d-8475-4523-b7c8-042327de1dc0",
-    "date": "2026-11-19T07:33:14.477Z",
-    "theme": "quiet-movers",
-    "text": "$SOL slipped a bit to $74.71, but its 24-hour swing was only about 4.16%, roughly 41% tighter than its usual week-long range.\n\n$BNB sat at $588.54, down 0.62%, and moved within a 3.12% band, that's about 37% narrower than normal.\n\n$ZEC held near $936.75, fell 1.75%, and its price only roamed 6.73% today, making the range roughly 31% tighter than the average.",
-    "status": "published",
-    "postId": 389867090469077,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/389867090469077?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "4d4919b94f7a84b3",
-      "sourceSnapshot": [
-        {
-          "symbol": "SOLUSDT",
-          "cashtag": "$SOL",
-          "lastPrice": 74.71,
-          "priceChangePercent": -0.32,
-          "last24hRangePct": 4.162762682371837,
-          "avgRangePct": 7.1132477238989225,
-          "ratio": 0.5852126685235332
-        },
-        {
-          "symbol": "BNBUSDT",
-          "cashtag": "$BNB",
-          "lastPrice": 588.54,
-          "priceChangePercent": -0.621,
-          "last24hRangePct": 3.1195840554592746,
-          "avgRangePct": 4.926974260817389,
-          "ratio": 0.633164268843112
-        },
-        {
-          "symbol": "ZECUSDT",
-          "cashtag": "$ZEC",
-          "lastPrice": 936.75,
-          "priceChangePercent": -1.753,
-          "last24hRangePct": 6.728582866293031,
-          "avgRangePct": 9.759787610307631,
-          "ratio": 0.6894189848134353
-        }
-      ],
-      "sourceFetchedAt": "2026-11-19T07:33:13.781Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
