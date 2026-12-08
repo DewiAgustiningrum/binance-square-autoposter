@@ -1,5 +1,29 @@
 [
   {
+    "id": "1e3476b2-5f3a-4039-b6fb-f2b2db7649fc",
+    "date": "2026-12-08T02:12:08.838Z",
+    "theme": "relative-strength",
+    "text": "$ETH slipped 1.58% against $BTC, now sitting at 0.0305 BTC. Meanwhile $BTC nudged up 0.47% in the last 24 h. The median alt in the most-traded basket dropped 1.14%, so $BTC is ahead of the typical alt. That median covers 19 coins. Bottom line: $BTC outperformed the alt median while $ETH lost ground versus $BTC.",
+    "status": "published",
+    "postId": 396512172635068,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/396512172635068?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "f7dc8ae1a8b8c060",
+      "sourceSnapshot": {
+        "ethBtcPrice": 0.0305,
+        "ethBtcChangePercent": -1.581,
+        "btcChangePercent": 0.465,
+        "altsMedianChangePercent": -1.135,
+        "altsCount": 19
+      },
+      "sourceFetchedAt": "2026-12-08T02:12:08.164Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "17f60746-ae2e-433a-8fc6-50191ee9c9a2",
     "date": "2026-12-07T08:25:42.501Z",
     "theme": "leaders-laggards",
@@ -1319,34 +1343,6 @@
         }
       ],
       "sourceFetchedAt": "2026-11-19T07:33:13.781Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "a26b37cd-36ea-4378-a299-866fecb7bd11",
-    "date": "2026-11-18T07:38:02.091Z",
-    "theme": "breakout-watch",
-    "text": "$SOXLB jumped to $51.76 and swung about 51% wider than its usual daily range. The 24-hour price spread hit 24.0%, well above the 15.9% average. That's a noticeably wider move for today.",
-    "status": "published",
-    "postId": 389514374612360,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/389514374612360?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "4f6560a87dd88b1f",
-      "sourceSnapshot": [
-        {
-          "symbol": "SOXLBUSDT",
-          "cashtag": "$SOXLB",
-          "lastPrice": 51.76,
-          "priceChangePercent": 2.903,
-          "last24hRangePct": 24.01468315301391,
-          "avgRangePct": 15.922407176334772,
-          "ratio": 1.5082319455255837
-        }
-      ],
-      "sourceFetchedAt": "2026-11-18T07:38:01.503Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
