@@ -1,5 +1,51 @@
 [
   {
+    "id": "e5481752-a51a-4fd6-b014-df7c3c7067eb",
+    "date": "2026-12-10T22:57:10.792Z",
+    "theme": "quiet-movers",
+    "text": "$BNB slipped to $440.45 and its 24-hour swing was about 57% tighter than its usual week-long range.\n\n$ETH dropped to $1,450.67, moving in a band roughly 56% narrower than normal.\n\n$XRP sat at $0.7821, its daily window about 55% tighter than the past seven days.",
+    "status": "published",
+    "postId": 397525940102107,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/397525940102107?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "b0853742df8285b3",
+      "sourceSnapshot": [
+        {
+          "symbol": "BNBUSDT",
+          "cashtag": "$BNB",
+          "lastPrice": 440.45,
+          "priceChangePercent": -3.647,
+          "last24hRangePct": 4.615733908502665,
+          "avgRangePct": 10.848746849780001,
+          "ratio": 0.42546240339235736
+        },
+        {
+          "symbol": "ETHUSDT",
+          "cashtag": "$ETH",
+          "lastPrice": 1450.67,
+          "priceChangePercent": -3.974,
+          "last24hRangePct": 4.826735232685586,
+          "avgRangePct": 11.052284289008488,
+          "ratio": 0.4367183386230646
+        },
+        {
+          "symbol": "XRPUSDT",
+          "cashtag": "$XRP",
+          "lastPrice": 0.7821,
+          "priceChangePercent": -4.025,
+          "last24hRangePct": 4.871499808208672,
+          "avgRangePct": 10.832563171138014,
+          "ratio": 0.44970887602928206
+        }
+      ],
+      "sourceFetchedAt": "2026-12-10T22:57:10.051Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "e7ca43fe-99e3-4b89-94d5-f0bfda5c94ea",
     "date": "2026-12-10T03:14:10.625Z",
     "theme": "morning-brief",
@@ -1288,83 +1334,6 @@
         "altsCount": 19
       },
       "sourceFetchedAt": "2026-11-21T07:18:34.043Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "6af57287-eea0-4890-9424-a01e6b12c2ed",
-    "date": "2026-11-20T20:28:00.225Z",
-    "theme": "leaders-laggards",
-    "text": "$TRX slipped 2.9% to $0.3016 on 29.7 M USDT volume, while $SOXLB plunged 31.1% to $31.75 on a hefty 126.7 M USDT volume, a one-day move this big is an outlier. $ZEC also fell hard, down 15.5% to $754.43 with 240.2 M USDT traded, another outlier swing. All three saw massive volume behind the drops.",
-    "status": "published",
-    "postId": 390411390823748,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/390411390823748?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "cc6c0698e1f75c5a",
-      "sourceSnapshot": {
-        "leaders": [
-          {
-            "symbol": "TRXUSDT",
-            "cashtag": "$TRX",
-            "lastPrice": 0.3016,
-            "priceChangePercent": -2.866,
-            "highPrice": 0.311,
-            "lowPrice": 0.301,
-            "quoteVolume": 29746514.05588
-          },
-          {
-            "symbol": "PAXGUSDT",
-            "cashtag": "$PAXG",
-            "lastPrice": 3513.72,
-            "priceChangePercent": -4.106,
-            "highPrice": 3664.69,
-            "lowPrice": 3501,
-            "quoteVolume": 42858912.184803
-          },
-          {
-            "symbol": "XAUTUSDT",
-            "cashtag": "$XAUT",
-            "lastPrice": 3513.86,
-            "priceChangePercent": -4.123,
-            "highPrice": 3666.16,
-            "lowPrice": 3502.52,
-            "quoteVolume": 77703615.898694
-          }
-        ],
-        "laggards": [
-          {
-            "symbol": "SOXLBUSDT",
-            "cashtag": "$SOXLB",
-            "lastPrice": 31.75,
-            "priceChangePercent": -31.053,
-            "highPrice": 46.77,
-            "lowPrice": 31.3,
-            "quoteVolume": 126665459.21786
-          },
-          {
-            "symbol": "ZECUSDT",
-            "cashtag": "$ZEC",
-            "lastPrice": 754.43,
-            "priceChangePercent": -15.486,
-            "highPrice": 899,
-            "lowPrice": 745.88,
-            "quoteVolume": 240191923.92514
-          },
-          {
-            "symbol": "MUBUSDT",
-            "cashtag": "$MUB",
-            "lastPrice": 597.03,
-            "priceChangePercent": -14.466,
-            "highPrice": 701.66,
-            "lowPrice": 591.28,
-            "quoteVolume": 31008811.75224
-          }
-        ]
-      },
-      "sourceFetchedAt": "2026-11-20T20:27:59.491Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
