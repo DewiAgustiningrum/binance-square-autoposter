@@ -1,5 +1,82 @@
 [
   {
+    "id": "f90bf411-2665-4bc6-9ecd-02631e749455",
+    "date": "2026-12-12T09:41:58.461Z",
+    "theme": "leaders-laggards",
+    "text": "$PREDICT jumped 174.8% to $0.80 on 62.6 M USDT volume, a one-day outlier. $SOXLB rose 15.2% to $34.29 with 67.6 M USDT traded, holding near its high of $34.75. Meanwhile $NEAR slipped 1.7% to $2.55 on 31.6 M USDT volume, staying close to the low of $2.50.",
+    "status": "published",
+    "postId": 398038299683576,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/398038299683576?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "bc25d21a57ad3b28",
+      "sourceSnapshot": {
+        "leaders": [
+          {
+            "symbol": "PREDICTUSDT",
+            "cashtag": "$PREDICT",
+            "lastPrice": 0.797,
+            "priceChangePercent": 174.828,
+            "highPrice": 0.96,
+            "lowPrice": 0.29,
+            "quoteVolume": 62630816.43457
+          },
+          {
+            "symbol": "SOXLBUSDT",
+            "cashtag": "$SOXLB",
+            "lastPrice": 34.29,
+            "priceChangePercent": 15.183,
+            "highPrice": 34.75,
+            "lowPrice": 29.6,
+            "quoteVolume": 67551981.44142
+          },
+          {
+            "symbol": "EDENUSDT",
+            "cashtag": "$EDEN",
+            "lastPrice": 0.12026,
+            "priceChangePercent": 14.034,
+            "highPrice": 0.12632,
+            "lowPrice": 0.07762,
+            "quoteVolume": 29209141.684814
+          }
+        ],
+        "laggards": [
+          {
+            "symbol": "NEARUSDT",
+            "cashtag": "$NEAR",
+            "lastPrice": 2.547,
+            "priceChangePercent": -1.698,
+            "highPrice": 2.649,
+            "lowPrice": 2.498,
+            "quoteVolume": 31580342.2324
+          },
+          {
+            "symbol": "XRPUSDT",
+            "cashtag": "$XRP",
+            "lastPrice": 0.7799,
+            "priceChangePercent": -0.038,
+            "highPrice": 0.7853,
+            "lowPrice": 0.7604,
+            "quoteVolume": 90089765.93479
+          },
+          {
+            "symbol": "TRXUSDT",
+            "cashtag": "$TRX",
+            "lastPrice": 0.2703,
+            "priceChangePercent": 0.185,
+            "highPrice": 0.2703,
+            "lowPrice": 0.2675,
+            "quoteVolume": 32706010.5361
+          }
+        ]
+      },
+      "sourceFetchedAt": "2026-12-12T09:41:57.516Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "e5481752-a51a-4fd6-b014-df7c3c7067eb",
     "date": "2026-12-10T22:57:10.792Z",
     "theme": "quiet-movers",
@@ -1310,30 +1387,6 @@
         }
       ],
       "sourceFetchedAt": "2026-11-21T19:22:40.129Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "c8010389-1c04-41ba-93ce-4c2ecde1dec3",
-    "date": "2026-11-21T07:18:34.736Z",
-    "theme": "relative-strength",
-    "text": "$ETH slipped 0.5% against $BTC, so it's losing a bit of relative strength. Meanwhile $BTC dropped 5.94% in the last 24 h, but that's still better than the median alt, which fell 7.95% across the 19-coin basket. In short, BTC's outpacing the typical alt, while ETH's giving ground to BTC.",
-    "status": "published",
-    "postId": 390571276193738,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/390571276193738?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "c0d129d6ca8c7a66",
-      "sourceSnapshot": {
-        "ethBtcPrice": 0.02806,
-        "ethBtcChangePercent": -0.496,
-        "btcChangePercent": -5.943,
-        "altsMedianChangePercent": -7.954,
-        "altsCount": 19
-      },
-      "sourceFetchedAt": "2026-11-21T07:18:34.043Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
