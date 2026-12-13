@@ -1,5 +1,32 @@
 [
   {
+    "id": "802e3841-50a9-4822-b82d-a5a24633bcda",
+    "date": "2026-12-13T21:50:01.397Z",
+    "theme": "market-regime",
+    "text": "$BTC slipped 0.28% while most alts jumped. 79% of the 19 tracked coins were up, only 21% down. The median alt rose about 1.14%, so the typical alt held up better than $BTC. Their average 24-hour range was 4.97%.\n\nOverall it felt like a broad rally on the alt side, with $BTC the laggard. The numbers say it was a clear up-move for the alt crowd and a modest dip for Bitcoin.",
+    "status": "published",
+    "postId": 398571119274046,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/398571119274046?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "f220252d4066bdf4",
+      "sourceSnapshot": {
+        "btcChangePercent": -0.28,
+        "altsMedianChangePercent": 1.14,
+        "altsCount": 19,
+        "breadthUpPct": 79,
+        "breadthDownPct": 21,
+        "medianRangePct": 4.97,
+        "direction": "broad-up",
+        "leadership": "alts-ahead"
+      },
+      "sourceFetchedAt": "2026-12-13T21:50:00.681Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "75943f28-4c7f-4178-b64c-7587d6196c36",
     "date": "2026-12-13T04:34:58.861Z",
     "theme": "breakout-watch",
@@ -1332,43 +1359,6 @@
         ]
       },
       "sourceFetchedAt": "2026-11-22T19:46:18.733Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "e9b1b452-d469-4243-a4cd-0ef58c7f6d96",
-    "date": "2026-11-22T06:58:56.264Z",
-    "theme": "quiet-movers",
-    "text": "$SOXLB is sitting at $32.47, down 0.49% in the last 24 h. Its price swing was about 67% tighter than its usual weekly range, moving only ~7% today versus a 21% average.\n\n$HYPE traded around $60.13, up 2.56%. The token's range was roughly 22% tighter than normal, a 7.5% swing compared with a 9.7% average.\n\nBoth pairs stayed well inside their typical volatility bands. The data shows $SOXLB's range at 6.99% and $HYPE's at 7.52% for the day.",
-    "status": "published",
-    "postId": 390920342977195,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/390920342977195?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "e5b425c0d154380c",
-      "sourceSnapshot": [
-        {
-          "symbol": "SOXLBUSDT",
-          "cashtag": "$SOXLB",
-          "lastPrice": 32.47,
-          "priceChangePercent": -0.49,
-          "last24hRangePct": 6.991068678780422,
-          "avgRangePct": 21.007080296884034,
-          "ratio": 0.33279582788177386
-        },
-        {
-          "symbol": "HYPEUSDT",
-          "cashtag": "$HYPE",
-          "lastPrice": 60.13,
-          "priceChangePercent": 2.558,
-          "last24hRangePct": 7.517046399467812,
-          "avgRangePct": 9.667241406626527,
-          "ratio": 0.7775792579582385
-        }
-      ],
-      "sourceFetchedAt": "2026-11-22T06:58:55.434Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
