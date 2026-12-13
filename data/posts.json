@@ -1,5 +1,33 @@
 [
   {
+    "id": "75943f28-4c7f-4178-b64c-7587d6196c36",
+    "date": "2026-12-13T04:34:58.861Z",
+    "theme": "breakout-watch",
+    "text": "$EDEN swung hard today, covering a range that's more than twice its normal 7-day spread. The token dropped 15.58% and is now sitting at $0.07705. That's a 78.7% daily swing versus the usual 36.7% range.",
+    "status": "published",
+    "postId": 398316747588021,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/398316747588021?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "d98516063aeec61c",
+      "sourceSnapshot": [
+        {
+          "symbol": "EDENUSDT",
+          "cashtag": "$EDEN",
+          "lastPrice": 0.07705,
+          "priceChangePercent": -15.58,
+          "last24hRangePct": 78.69086195722619,
+          "avgRangePct": 36.68153923768477,
+          "ratio": 2.1452442725299585
+        }
+      ],
+      "sourceFetchedAt": "2026-12-13T04:34:58.035Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "f90bf411-2665-4bc6-9ecd-02631e749455",
     "date": "2026-12-12T09:41:58.461Z",
     "theme": "leaders-laggards",
@@ -1341,52 +1369,6 @@
         }
       ],
       "sourceFetchedAt": "2026-11-22T06:58:55.434Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "22998af0-af32-4a27-be9c-45d99d4f1280",
-    "date": "2026-11-21T19:22:40.967Z",
-    "theme": "tokenized-stocks",
-    "text": "$SNDKB nudged up to 80.73 USDT, a 1.03% rise, after hitting a high of 81.9 USDT and testing a low near 77.63 USDT. The tokenized stock saw the biggest absolute price move among the three.\n\n$CRCLB slipped a touch, down 0.61% to 49.11 USDT, with a 9.47% 24-hour range, the widest swing here. Volume was hefty, 30,705,039 USDT moving through the Binance bStock market.\n\nMicron's $MUB held steady, up 1.02% at 610.59 USDT, trading between 584.96 USDT and 614.52 USDT. It logged 25,924,705 USDT in 24-hour volume.",
-    "status": "published",
-    "postId": 390749232670261,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/390749232670261?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "67c7c1e49f40c252",
-      "sourceSnapshot": [
-        {
-          "cashtag": "$SNDKB",
-          "name": "Sandisk",
-          "lastPriceUSDT": 80.73,
-          "priceChangePercent": 1.026,
-          "highPrice": 81.9,
-          "lowPrice": 77.63,
-          "volumeUSDT": 8238352
-        },
-        {
-          "cashtag": "$CRCLB",
-          "name": "Circle",
-          "lastPriceUSDT": 49.11,
-          "priceChangePercent": -0.607,
-          "highPrice": 49.88,
-          "lowPrice": 45.23,
-          "volumeUSDT": 30705039
-        },
-        {
-          "cashtag": "$MUB",
-          "name": "Micron",
-          "lastPriceUSDT": 610.59,
-          "priceChangePercent": 1.019,
-          "highPrice": 614.52,
-          "lowPrice": 584.96,
-          "volumeUSDT": 25924705
-        }
-      ],
-      "sourceFetchedAt": "2026-11-21T19:22:40.129Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
