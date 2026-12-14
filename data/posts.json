@@ -1,5 +1,54 @@
 [
   {
+    "id": "9f4502b0-a748-46ad-a875-3e7a1a9aef0e",
+    "date": "2026-12-14T14:21:43.592Z",
+    "theme": "daily-recap",
+    "text": "$BTC slipped to $46,844, down 2.11% after hitting a high of $48,164 and a low of $46,666. That 3.20% swing was the widest of the three and the biggest absolute move, with 830,453,209.19 USDT changing hands.\n\n$ETH drifted around $1,456, down 1.57% on the day. It peaked at $1,490.31 and found a floor at $1,445.07, a 3.11% range, while 366,200,564.50 USDT traded.\n\n$BNB gave a little ground, closing at $446.96, off 0.85%. The token's 24-hour band was $452.35-$443.62 (1.95% range) and it moved 39,614,318.02 USDT in volume.",
+    "status": "published",
+    "postId": 398814840400992,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/398814840400992?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "cd59b970b0a40a97",
+      "sourceSnapshot": [
+        {
+          "symbol": "BTCUSDT",
+          "cashtag": "$BTC",
+          "lastPrice": 46844.05,
+          "priceChangePercent": -2.111,
+          "highPrice": 48164.16,
+          "lowPrice": 46666,
+          "volume": 17487.49761,
+          "quoteVolume": 830453209.1926975
+        },
+        {
+          "symbol": "ETHUSDT",
+          "cashtag": "$ETH",
+          "lastPrice": 1456.73,
+          "priceChangePercent": -1.571,
+          "highPrice": 1490.31,
+          "lowPrice": 1445.07,
+          "volume": 248755.0392,
+          "quoteVolume": 366200564.50185
+        },
+        {
+          "symbol": "BNBUSDT",
+          "cashtag": "$BNB",
+          "lastPrice": 446.96,
+          "priceChangePercent": -0.845,
+          "highPrice": 452.35,
+          "lowPrice": 443.62,
+          "volume": 88456.203,
+          "quoteVolume": 39614318.01645
+        }
+      ],
+      "sourceFetchedAt": "2026-12-14T14:21:42.573Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "802e3841-50a9-4822-b82d-a5a24633bcda",
     "date": "2026-12-13T21:50:01.397Z",
     "theme": "market-regime",
@@ -1282,83 +1331,6 @@
         }
       ],
       "sourceFetchedAt": "2026-11-23T07:48:16.434Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "d63b4ce5-af9a-4728-b5c4-3c394baec825",
-    "date": "2026-11-22T19:46:19.484Z",
-    "theme": "leaders-laggards",
-    "text": "$NEAR jumped 4.2% to $2.99, hitting a high of $3.06, while $XRP slipped just under 1% to $0.9284, low of $0.9118. Meanwhile $SOL eased 0.6% to $70.3, trading between $68.74 and $71.43. Volume was strongest on $NEAR with about 66.9 M USDT, $XRP moved roughly 72.5 M USDT and $SOL topped 130 M USDT.",
-    "status": "published",
-    "postId": 391108936679509,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/391108936679509?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "6f4f3d104039ce82",
-      "sourceSnapshot": {
-        "leaders": [
-          {
-            "symbol": "NEARUSDT",
-            "cashtag": "$NEAR",
-            "lastPrice": 2.991,
-            "priceChangePercent": 4.216,
-            "highPrice": 3.06,
-            "lowPrice": 2.846,
-            "quoteVolume": 66928866.7041
-          },
-          {
-            "symbol": "SOXLBUSDT",
-            "cashtag": "$SOXLB",
-            "lastPrice": 33.74,
-            "priceChangePercent": 3.307,
-            "highPrice": 34.49,
-            "lowPrice": 32.16,
-            "quoteVolume": 23706702.10755
-          },
-          {
-            "symbol": "ENAUSDT",
-            "cashtag": "$ENA",
-            "lastPrice": 0.1009,
-            "priceChangePercent": 3.064,
-            "highPrice": 0.1039,
-            "lowPrice": 0.0969,
-            "quoteVolume": 14704157.861017
-          }
-        ],
-        "laggards": [
-          {
-            "symbol": "ACEUSDT",
-            "cashtag": "$ACE",
-            "lastPrice": 0.072,
-            "priceChangePercent": -15.789,
-            "highPrice": 0.0872,
-            "lowPrice": 0.0567,
-            "quoteVolume": 11864321.64516
-          },
-          {
-            "symbol": "XRPUSDT",
-            "cashtag": "$XRP",
-            "lastPrice": 0.9284,
-            "priceChangePercent": -0.876,
-            "highPrice": 0.9388,
-            "lowPrice": 0.9118,
-            "quoteVolume": 72499941.41199
-          },
-          {
-            "symbol": "SOLUSDT",
-            "cashtag": "$SOL",
-            "lastPrice": 70.3,
-            "priceChangePercent": -0.608,
-            "highPrice": 71.43,
-            "lowPrice": 68.74,
-            "quoteVolume": 130299650.42601
-          }
-        ]
-      },
-      "sourceFetchedAt": "2026-11-22T19:46:18.733Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
