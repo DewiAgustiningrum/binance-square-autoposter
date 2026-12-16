@@ -1,5 +1,42 @@
 [
   {
+    "id": "9f0654fc-8646-48bf-a386-0058f76ca803",
+    "date": "2026-12-16T08:39:41.400Z",
+    "theme": "quiet-movers",
+    "text": "$SOXLB sat at $32.35 and moved about 30% tighter than its usual daily swing, with a 12.15% range versus the typical 17.33%. $SOL was at $55.67, its 24-hour swing about 28% tighter than normal, 3.50% versus an average 4.86%. Both tokens nudged up a bit, $SOXLB +1.73% and $SOL +0.98% in the last 24 hours.",
+    "status": "published",
+    "postId": 399438570162805,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/399438570162805?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "90d5402a7a168b48",
+      "sourceSnapshot": [
+        {
+          "symbol": "SOXLBUSDT",
+          "cashtag": "$SOXLB",
+          "lastPrice": 32.35,
+          "priceChangePercent": 1.73,
+          "last24hRangePct": 12.148377125193209,
+          "avgRangePct": 17.333471875105637,
+          "ratio": 0.7008623092203893
+        },
+        {
+          "symbol": "SOLUSDT",
+          "cashtag": "$SOL",
+          "lastPrice": 55.67,
+          "priceChangePercent": 0.98,
+          "last24hRangePct": 3.5027842644153093,
+          "avgRangePct": 4.864294947069124,
+          "ratio": 0.7201011251437038
+        }
+      ],
+      "sourceFetchedAt": "2026-12-16T08:39:40.458Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "9f4502b0-a748-46ad-a875-3e7a1a9aef0e",
     "date": "2026-12-14T14:21:43.592Z",
     "theme": "daily-recap",
@@ -1285,52 +1322,6 @@
         }
       ],
       "sourceFetchedAt": "2026-11-23T23:58:53.766Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "44d5727c-2503-43b5-ac3b-0a05fff67c7c",
-    "date": "2026-11-23T07:48:17.247Z",
-    "theme": "quiet-movers",
-    "text": "$SNDKB barely moved, its 24-hour swing was about 95% tighter than usual, landing at $84.38 with a 5.12% gain.\n\n$ZEC's daily band was roughly 63% tighter than its week-average, trading around $786.66 and slipping just 0.1%.\n\n$SOXLB showed a somewhat tighter range, about 47% less volatile than normal, and jumped 10% to $35.6.\n\nAll three tokens kept their price swings well below their typical daily ranges.",
-    "status": "published",
-    "postId": 391286365944566,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/391286365944566?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "6cdc50dc78bf531b",
-      "sourceSnapshot": [
-        {
-          "symbol": "SNDKBUSDT",
-          "cashtag": "$SNDKB",
-          "lastPrice": 84.38,
-          "priceChangePercent": 5.12,
-          "last24hRangePct": 6.767006399620756,
-          "avgRangePct": 134.4301011347164,
-          "ratio": 0.0503384758510249
-        },
-        {
-          "symbol": "ZECUSDT",
-          "cashtag": "$ZEC",
-          "lastPrice": 786.66,
-          "priceChangePercent": -0.097,
-          "last24hRangePct": 4.148818527321952,
-          "avgRangePct": 11.330679586547328,
-          "ratio": 0.36615796039698756
-        },
-        {
-          "symbol": "SOXLBUSDT",
-          "cashtag": "$SOXLB",
-          "lastPrice": 35.6,
-          "priceChangePercent": 10.012,
-          "last24hRangePct": 11.207865168539332,
-          "avgRangePct": 21.222134525747485,
-          "ratio": 0.5281214834889267
-        }
-      ],
-      "sourceFetchedAt": "2026-11-23T07:48:16.434Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
