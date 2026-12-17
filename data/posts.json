@@ -1,5 +1,51 @@
 [
   {
+    "id": "87227eba-d016-49ee-9b4c-2e0b1755384d",
+    "date": "2026-12-17T13:19:06.820Z",
+    "theme": "breakout-watch",
+    "text": "$ETH is swinging hard, its 24-hour range was about twice its usual daily width, ending around $1445.04 and up 5.2%.\n\n$PEPE got a noticeable bounce too, trading in a band roughly 78% wider than normal; it's sitting at $0.00000384 after a 6.4% gain.\n\n$NVDAB also broke out of its typical range, moving about 68% beyond its average spread and finishing at $129.21 with a 6.3% rise.\n\nAll three saw daily swings well above their week-long averages.",
+    "status": "published",
+    "postId": 399861135148442,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/399861135148442?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "dca948b656434a15",
+      "sourceSnapshot": [
+        {
+          "symbol": "ETHUSDT",
+          "cashtag": "$ETH",
+          "lastPrice": 1445.04,
+          "priceChangePercent": 5.218,
+          "last24hRangePct": 9.845402203399214,
+          "avgRangePct": 4.912168437535172,
+          "ratio": 2.0042883969873477
+        },
+        {
+          "symbol": "PEPEUSDT",
+          "cashtag": "$PEPE",
+          "lastPrice": 0.00000384,
+          "priceChangePercent": 6.371,
+          "last24hRangePct": 10.937500000000007,
+          "avgRangePct": 6.136303355383353,
+          "ratio": 1.7824249171782853
+        },
+        {
+          "symbol": "NVDABUSDT",
+          "cashtag": "$NVDAB",
+          "lastPrice": 129.21,
+          "priceChangePercent": 6.346,
+          "last24hRangePct": 9.472217922922145,
+          "avgRangePct": 5.630480379615503,
+          "ratio": 1.6823107948684457
+        }
+      ],
+      "sourceFetchedAt": "2026-12-17T13:19:06.020Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "04a70e3f-2caa-45eb-8a56-23122cba5c31",
     "date": "2026-12-16T21:10:10.333Z",
     "theme": "leaders-laggards",
@@ -1304,52 +1350,6 @@
         }
       ],
       "sourceFetchedAt": "2026-11-24T22:31:43.810Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "ea6e4509-57ad-4bab-9fee-fa77a2888cc3",
-    "date": "2026-11-24T10:00:11.946Z",
-    "theme": "breakout-watch",
-    "text": "$NVDAB jumped to $157.94 and swung about three times its usual daily range, up 15.6% in 24 h.\n\n$ZEC slipped to $742, its price wobbling roughly double the normal spread and down 6.8% today.\n\n$SOL sat at $70.77, moving nearly twice as far as it normally does and slipping 2.4% over the day.\n\nAll three tokens traded with a 24-hour range well over twice their weekly average.",
-    "status": "published",
-    "postId": 391672679106504,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/391672679106504?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "22d5fe49ddbfabc6",
-      "sourceSnapshot": [
-        {
-          "symbol": "NVDABUSDT",
-          "cashtag": "$NVDAB",
-          "lastPrice": 157.94,
-          "priceChangePercent": 15.571,
-          "last24hRangePct": 23.747069631882397,
-          "avgRangePct": 8.175311794243964,
-          "ratio": 2.9047295356492855
-        },
-        {
-          "symbol": "ZECUSDT",
-          "cashtag": "$ZEC",
-          "lastPrice": 742,
-          "priceChangePercent": -6.791,
-          "last24hRangePct": 22.095248362666098,
-          "avgRangePct": 10.642450825281966,
-          "ratio": 2.076142866469923
-        },
-        {
-          "symbol": "SOLUSDT",
-          "cashtag": "$SOL",
-          "lastPrice": 70.77,
-          "priceChangePercent": -2.359,
-          "last24hRangePct": 11.828716789146416,
-          "avgRangePct": 5.7998354689548774,
-          "ratio": 2.0394917842864144
-        }
-      ],
-      "sourceFetchedAt": "2026-11-24T10:00:11.228Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
