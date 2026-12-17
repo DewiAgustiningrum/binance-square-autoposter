@@ -1,5 +1,54 @@
 [
   {
+    "id": "5a58598f-b897-45a5-9547-dd99e45f1582",
+    "date": "2026-12-17T22:11:07.918Z",
+    "theme": "morning-brief",
+    "text": "$BTC bounced to $45,826.78, up 4.14% in 24 h. It swung between $43,762.17 and $46,493.32, a 5.96% range, and pumped the most USDT volume at about $1.26 billion.\n\n$ETH surged to $1,488.12, climbing 10.13%. The coin's price danced from $1,350.01 up to $1,508.54, a 10.65% swing, the widest of the three, and it posted the biggest absolute move.\n\n$BNB nudged higher to $445, gaining 3.87%. Its 24 h band ran $428-$447.8, a 4.45% spread, and it moved about $61.45 million in USDT.",
+    "status": "published",
+    "postId": 399991884297445,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/399991884297445?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "3a6091adbaf363f2",
+      "sourceSnapshot": [
+        {
+          "symbol": "BTCUSDT",
+          "cashtag": "$BTC",
+          "lastPrice": 45826.78,
+          "priceChangePercent": 4.137,
+          "highPrice": 46493.32,
+          "lowPrice": 43762.17,
+          "volume": 27720.44504,
+          "quoteVolume": 1258044305.8155973
+        },
+        {
+          "symbol": "ETHUSDT",
+          "cashtag": "$ETH",
+          "lastPrice": 1488.12,
+          "priceChangePercent": 10.13,
+          "highPrice": 1508.54,
+          "lowPrice": 1350.01,
+          "volume": 450538.3096,
+          "quoteVolume": 647768409.610694
+        },
+        {
+          "symbol": "BNBUSDT",
+          "cashtag": "$BNB",
+          "lastPrice": 445,
+          "priceChangePercent": 3.865,
+          "highPrice": 447.8,
+          "lowPrice": 428,
+          "volume": 140746.634,
+          "quoteVolume": 61450622.36206
+        }
+      ],
+      "sourceFetchedAt": "2026-12-17T22:11:07.066Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "87227eba-d016-49ee-9b4c-2e0b1755384d",
     "date": "2026-12-17T13:19:06.820Z",
     "theme": "breakout-watch",
@@ -1304,52 +1353,6 @@
         "leadership": "btc-ahead"
       },
       "sourceFetchedAt": "2026-11-25T08:44:03.749Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "838d487e-f5c5-4d04-89f5-a75f0781ff76",
-    "date": "2026-11-24T22:31:44.569Z",
-    "theme": "tokenized-stocks",
-    "text": "$NVDAB is sitting at 154.03 USDT, down 6.936% on the day. The token hit a high of 169.03 and a low of 150.69, with about 67.2 million USDT changing hands.\n\n$SNDKB took the biggest hit, sliding 11.956% to 78.28 USDT. Its 24-hour swing was the widest at roughly 19.2%, ranging from 75.07 up to 90.1, and it moved about 11.5 million USDT in volume.\n\nCerebras' bStock, $CBRSB, is at 89.45 USDT after a 10.326% drop. The token's range was 16.11%, bouncing between 86.22 and 100.63, with 751 k USDT traded.",
-    "status": "published",
-    "postId": 391857377932876,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/391857377932876?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "8ccc9977dadafb9e",
-      "sourceSnapshot": [
-        {
-          "cashtag": "$NVDAB",
-          "name": "Nvidia",
-          "lastPriceUSDT": 154.03,
-          "priceChangePercent": -6.936,
-          "highPrice": 169.03,
-          "lowPrice": 150.69,
-          "volumeUSDT": 67216898
-        },
-        {
-          "cashtag": "$SNDKB",
-          "name": "Sandisk",
-          "lastPriceUSDT": 78.28,
-          "priceChangePercent": -11.956,
-          "highPrice": 90.1,
-          "lowPrice": 75.07,
-          "volumeUSDT": 11508918
-        },
-        {
-          "cashtag": "$CBRSB",
-          "name": "Cerebras",
-          "lastPriceUSDT": 89.45,
-          "priceChangePercent": -10.326,
-          "highPrice": 100.63,
-          "lowPrice": 86.22,
-          "volumeUSDT": 751002
-        }
-      ],
-      "sourceFetchedAt": "2026-11-24T22:31:43.810Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
