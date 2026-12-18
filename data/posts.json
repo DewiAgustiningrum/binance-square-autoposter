@@ -1,5 +1,51 @@
 [
   {
+    "id": "5e9a0917-6a21-41cd-ae7f-6d3a768770a4",
+    "date": "2026-12-18T05:31:16.797Z",
+    "theme": "tokenized-stocks",
+    "text": "$NVDAB jumped 5.416% to 133.32 USDT, hitting a high of 138.8 USDT and pulling back to 126.34 USDT. The 24h volume topped the list at 58,730,175 USDT.\n\n$MUB slipped 1.913% down to 799.19 USDT, trading between 862.65 USDT and 782.65 USDT. Its range was the widest at about 10 % of price, with 10,060,499 USDT changing hands.\n\n$CRCLB inched up 0.78% to 42.62 USDT, low-high band 42.2-45.06 USDT and 9,007,973 USDT traded.\n\n$NVDAB moved the most in absolute price change.",
+    "status": "published",
+    "postId": 400100055430775,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/400100055430775?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "fc32295062c1c3bb",
+      "sourceSnapshot": [
+        {
+          "cashtag": "$MUB",
+          "name": "Micron",
+          "lastPriceUSDT": 799.19,
+          "priceChangePercent": -1.913,
+          "highPrice": 862.65,
+          "lowPrice": 782.65,
+          "volumeUSDT": 10060499
+        },
+        {
+          "cashtag": "$NVDAB",
+          "name": "Nvidia",
+          "lastPriceUSDT": 133.32,
+          "priceChangePercent": 5.416,
+          "highPrice": 138.8,
+          "lowPrice": 126.34,
+          "volumeUSDT": 58730175
+        },
+        {
+          "cashtag": "$CRCLB",
+          "name": "Circle",
+          "lastPriceUSDT": 42.62,
+          "priceChangePercent": 0.78,
+          "highPrice": 45.06,
+          "lowPrice": 42.2,
+          "volumeUSDT": 9007973
+        }
+      ],
+      "sourceFetchedAt": "2026-12-18T05:31:16.146Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "5a58598f-b897-45a5-9547-dd99e45f1582",
     "date": "2026-12-17T22:11:07.918Z",
     "theme": "morning-brief",
@@ -1326,33 +1372,6 @@
         ]
       },
       "sourceFetchedAt": "2026-11-25T21:46:22.183Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "3bb29d2c-b771-4a7c-92ff-b9e1770c92f4",
-    "date": "2026-11-25T08:44:04.352Z",
-    "theme": "market-regime",
-    "text": "$BTC slipped 1.87% while the median alt fell 3.63%, so BTC held up better than the pack. Out of 19 alts, 95% were down and only 5% managed to rise, that's a clear broad decline. The typical 24-hour range for alts was 7.45%, showing how much they swung. All in all, the market was dominated by red, with BTC the least bruised.",
-    "status": "published",
-    "postId": 392007865550166,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/392007865550166?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "5273087902388321",
-      "sourceSnapshot": {
-        "btcChangePercent": -1.87,
-        "altsMedianChangePercent": -3.63,
-        "altsCount": 19,
-        "breadthUpPct": 5,
-        "breadthDownPct": 95,
-        "medianRangePct": 7.45,
-        "direction": "broad-down",
-        "leadership": "btc-ahead"
-      },
-      "sourceFetchedAt": "2026-11-25T08:44:03.749Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
