@@ -1,5 +1,82 @@
 [
   {
+    "id": "ced045de-c613-4180-bccc-98a96975d0b0",
+    "date": "2026-12-18T22:06:29.918Z",
+    "theme": "leaders-laggards",
+    "text": "$EDEN jumped 30.37% to $0.0778 on $32.44 M volume, a one-day move this big is an outlier. $MMT rose 13.34% to $0.1529 with $21.82 M traded, also a rare spike. Meanwhile $XRP slipped 0.21% to $0.777 on $91.37 M volume, barely moving but still the top loser. All three stats are from the last 24 hours.",
+    "status": "published",
+    "postId": 400344639835026,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/400344639835026?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "8c76600d86263d75",
+      "sourceSnapshot": {
+        "leaders": [
+          {
+            "symbol": "EDENUSDT",
+            "cashtag": "$EDEN",
+            "lastPrice": 0.07783,
+            "priceChangePercent": 30.369,
+            "highPrice": 0.09536,
+            "lowPrice": 0.05871,
+            "quoteVolume": 32439389.721362
+          },
+          {
+            "symbol": "MMTUSDT",
+            "cashtag": "$MMT",
+            "lastPrice": 0.1529,
+            "priceChangePercent": 13.343,
+            "highPrice": 0.1988,
+            "lowPrice": 0.1306,
+            "quoteVolume": 21820974.45125
+          },
+          {
+            "symbol": "INITUSDT",
+            "cashtag": "$INIT",
+            "lastPrice": 0.2655,
+            "priceChangePercent": 12.61,
+            "highPrice": 0.2859,
+            "lowPrice": 0.2276,
+            "quoteVolume": 19726609.686361
+          }
+        ],
+        "laggards": [
+          {
+            "symbol": "SNDKBUSDT",
+            "cashtag": "$SNDKB",
+            "lastPrice": 91.68,
+            "priceChangePercent": -1.789,
+            "highPrice": 93.53,
+            "lowPrice": 85.95,
+            "quoteVolume": 21474906.0138
+          },
+          {
+            "symbol": "XRPUSDT",
+            "cashtag": "$XRP",
+            "lastPrice": 0.777,
+            "priceChangePercent": -0.205,
+            "highPrice": 0.7805,
+            "lowPrice": 0.7483,
+            "quoteVolume": 91371879.89585
+          },
+          {
+            "symbol": "PEPEUSDT",
+            "cashtag": "$PEPE",
+            "lastPrice": 0.00000388,
+            "priceChangePercent": 0,
+            "highPrice": 0.0000039,
+            "lowPrice": 0.00000371,
+            "quoteVolume": 22004758.9810099
+          }
+        ]
+      },
+      "sourceFetchedAt": "2026-12-18T22:06:29.223Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "1b5570fc-2415-45d8-9d25-863bae017164",
     "date": "2026-12-18T12:55:14.448Z",
     "theme": "daily-recap",
@@ -1320,30 +1397,6 @@
         }
       ],
       "sourceFetchedAt": "2026-11-26T21:39:37.799Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "35eb7155-2953-4094-8ff1-2d184af184a8",
-    "date": "2026-11-26T08:29:33.387Z",
-    "theme": "relative-strength",
-    "text": "$ETH slipped 0.14% against $BTC, now sitting at 0.02784 BTC. Meanwhile $BTC nudged up 2.87% in USD terms. The median alt in the top-20 basket jumped 3.53%, so the typical alt outpaced $BTC over the last 24 h. In short, $ETH is losing a touch of relative strength to $BTC, and the broader alt set is beating $BTC's gain.",
-    "status": "published",
-    "postId": 392358191342449,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/392358191342449?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "70e4d5763faafe6f",
-      "sourceSnapshot": {
-        "ethBtcPrice": 0.02784,
-        "ethBtcChangePercent": -0.143,
-        "btcChangePercent": 2.872,
-        "altsMedianChangePercent": 3.533,
-        "altsCount": 19
-      },
-      "sourceFetchedAt": "2026-11-26T08:29:32.693Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
