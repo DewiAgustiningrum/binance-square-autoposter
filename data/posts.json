@@ -1,5 +1,42 @@
 [
   {
+    "id": "abce7814-c285-4743-8acf-4668cbcdab2c",
+    "date": "2026-12-19T21:25:53.953Z",
+    "theme": "breakout-watch",
+    "text": "$MMT's price swung about 3.4 times its usual daily range, hitting a 45 % spread in the last 24 h while the token sits at $0.1736 and is up 12.36 %.\n\n$PEPE saw a noticeably wider day, moving 1.8 times its norm with an 11.1 % range and a tiny 8.66 % gain, last price $0.00000414.",
+    "status": "published",
+    "postId": 400688556620125,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/400688556620125?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "98d6311b77a8f22c",
+      "sourceSnapshot": [
+        {
+          "symbol": "MMTUSDT",
+          "cashtag": "$MMT",
+          "lastPrice": 0.1736,
+          "priceChangePercent": 12.362,
+          "last24hRangePct": 45.15011547344112,
+          "avgRangePct": 13.273260278831726,
+          "ratio": 3.4015844280132734
+        },
+        {
+          "symbol": "PEPEUSDT",
+          "cashtag": "$PEPE",
+          "lastPrice": 0.00000414,
+          "priceChangePercent": 8.661,
+          "last24hRangePct": 11.111111111111127,
+          "avgRangePct": 6.15462156106928,
+          "ratio": 1.805328077585444
+        }
+      ],
+      "sourceFetchedAt": "2026-12-19T21:25:53.316Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "bd7fd575-0f09-48bd-8395-917b91eecf5d",
     "date": "2026-12-19T12:23:31.587Z",
     "theme": "quiet-movers",
@@ -1333,52 +1370,6 @@
         "leadership": "alts-ahead"
       },
       "sourceFetchedAt": "2026-11-27T21:24:16.761Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "c0f04264-2997-4830-a7c9-1759f52c3d3b",
-    "date": "2026-11-27T08:43:15.352Z",
-    "theme": "tokenized-stocks",
-    "text": "$SNDKB jumped to 80.58 USDT, up 7.026% in 24 h. The token hit a high of 81.86 USDT and slid down to a low of 73.97 USDT, giving it the widest 9.79% range of the three. Volume topped the board at 10,627,687 USDT.\n\n$MUB is riding a 5.587% gain, last at 643.48 USDT. It bounced between 603.07 USDT and 646.44 USDT, a 6.74% swing, and moved about 3,991,467 USDT in the last day.\n\n$CRCLB nudged higher, sitting at 50.89 USDT after a 4.176% rise. Its 24 h band ran from 48.1 USDT to 51.13 USDT, a 5.95% range, with 4,646,060 USDT traded.",
-    "status": "published",
-    "postId": 392715452297939,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/392715452297939?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "992625038164208c",
-      "sourceSnapshot": [
-        {
-          "cashtag": "$CRCLB",
-          "name": "Circle",
-          "lastPriceUSDT": 50.89,
-          "priceChangePercent": 4.176,
-          "highPrice": 51.13,
-          "lowPrice": 48.1,
-          "volumeUSDT": 4646060
-        },
-        {
-          "cashtag": "$MUB",
-          "name": "Micron",
-          "lastPriceUSDT": 643.48,
-          "priceChangePercent": 5.587,
-          "highPrice": 646.44,
-          "lowPrice": 603.07,
-          "volumeUSDT": 3991467
-        },
-        {
-          "cashtag": "$SNDKB",
-          "name": "Sandisk",
-          "lastPriceUSDT": 80.58,
-          "priceChangePercent": 7.026,
-          "highPrice": 81.86,
-          "lowPrice": 73.97,
-          "volumeUSDT": 10627687
-        }
-      ],
-      "sourceFetchedAt": "2026-11-27T08:43:14.319Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
