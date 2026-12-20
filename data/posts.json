@@ -1,5 +1,32 @@
 [
   {
+    "id": "da729da1-0ac3-4b6f-915b-e1bf601ccdc1",
+    "date": "2026-12-20T12:29:22.735Z",
+    "theme": "market-regime",
+    "text": "$BTC slipped 1.11% and the median alt fell 0.71%, so they pretty much moved together. About three-quarters of the 19 alts were down (74%) while only 26% managed to stay up, that's a clear broad decline. The typical alt's 24-hour range was 4.61%, giving a sense of how much they swung. In short, the market was broadly bearish, with BTC holding up about the same as the rest of the pack and most alts losing ground.",
+    "status": "published",
+    "postId": 400910596374130,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/400910596374130?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "eb4ce7f5eaba3dc4",
+      "sourceSnapshot": {
+        "btcChangePercent": -1.11,
+        "altsMedianChangePercent": -0.71,
+        "altsCount": 19,
+        "breadthUpPct": 26,
+        "breadthDownPct": 74,
+        "medianRangePct": 4.61,
+        "direction": "broad-down",
+        "leadership": "in-line"
+      },
+      "sourceFetchedAt": "2026-12-20T12:29:22.257Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "b599cf42-da0a-4105-af48-90bed23458db",
     "date": "2026-12-20T05:12:36.035Z",
     "theme": "relative-strength",
@@ -1290,83 +1317,6 @@
         }
       ],
       "sourceFetchedAt": "2026-11-29T07:36:55.139Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "6b69fd0e-ba01-48cf-a669-ea466fbbc1e5",
-    "date": "2026-11-28T20:13:12.634Z",
-    "theme": "leaders-laggards",
-    "text": "$ACE jumped 17.6% to $0.0854, volume about 13.1 M USDT, while $PORTAL plunged 61.1% to $0.01493 on a 53.1 M USDT turnover, a one-day move this big is an outlier. $WLFI also tumbled 51.5% to $0.0175, trading roughly 156.5 M USDT in the last 24 h.",
-    "status": "published",
-    "postId": 393238910172455,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/393238910172455?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "c5e830485de7bf89",
-      "sourceSnapshot": {
-        "leaders": [
-          {
-            "symbol": "ACEUSDT",
-            "cashtag": "$ACE",
-            "lastPrice": 0.0854,
-            "priceChangePercent": 17.631,
-            "highPrice": 0.115,
-            "lowPrice": 0.0723,
-            "quoteVolume": 13114819.40304
-          },
-          {
-            "symbol": "SOXLBUSDT",
-            "cashtag": "$SOXLB",
-            "lastPrice": 36.18,
-            "priceChangePercent": 0.64,
-            "highPrice": 36.54,
-            "lowPrice": 34.54,
-            "quoteVolume": 11703290.29086
-          },
-          {
-            "symbol": "TRXUSDT",
-            "cashtag": "$TRX",
-            "lastPrice": 0.3,
-            "priceChangePercent": -0.2,
-            "highPrice": 0.3011,
-            "lowPrice": 0.2987,
-            "quoteVolume": 17222212.86848
-          }
-        ],
-        "laggards": [
-          {
-            "symbol": "PORTALUSDT",
-            "cashtag": "$PORTAL",
-            "lastPrice": 0.01493,
-            "priceChangePercent": -61.079,
-            "highPrice": 0.05619,
-            "lowPrice": 0.01433,
-            "quoteVolume": 53052897.533133
-          },
-          {
-            "symbol": "WLFIUSDT",
-            "cashtag": "$WLFI",
-            "lastPrice": 0.0175,
-            "priceChangePercent": -51.524,
-            "highPrice": 0.0371,
-            "lowPrice": 0.0156,
-            "quoteVolume": 156501255.64871
-          },
-          {
-            "symbol": "TRUMPUSDT",
-            "cashtag": "$TRUMP",
-            "lastPrice": 0.761,
-            "priceChangePercent": -12.023,
-            "highPrice": 0.888,
-            "lowPrice": 0.728,
-            "quoteVolume": 18738834.584817
-          }
-        ]
-      },
-      "sourceFetchedAt": "2026-11-28T20:13:11.807Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
