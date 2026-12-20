@@ -1,5 +1,29 @@
 [
   {
+    "id": "b599cf42-da0a-4105-af48-90bed23458db",
+    "date": "2026-12-20T05:12:36.035Z",
+    "theme": "relative-strength",
+    "text": "$ETH is pulling a little ahead of $BTC, up 0.574% in BTC terms. Meanwhile $BTC slipped 0.834% over the last 24 h. The median alt in the 19-coin basket dropped only 0.608%, so it's actually outpacing $BTC. In short, ETH's gaining relative strength while BTC's lagging behind the typical alt.",
+    "status": "published",
+    "postId": 400803252813975,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/400803252813975?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "27e553a194fa27f1",
+      "sourceSnapshot": {
+        "ethBtcPrice": 0.0333,
+        "ethBtcChangePercent": 0.574,
+        "btcChangePercent": -0.834,
+        "altsMedianChangePercent": -0.608,
+        "altsCount": 19
+      },
+      "sourceFetchedAt": "2026-12-20T05:12:35.499Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "abce7814-c285-4743-8acf-4668cbcdab2c",
     "date": "2026-12-19T21:25:53.953Z",
     "theme": "breakout-watch",
@@ -1343,33 +1367,6 @@
         ]
       },
       "sourceFetchedAt": "2026-11-28T20:13:11.807Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "70b70f2a-ca96-4d5c-a73d-1b27de54066e",
-    "date": "2026-11-27T21:24:17.371Z",
-    "theme": "market-regime",
-    "text": "$BTC slipped 1.64% in the last 24 h. Most alts held up better, the median up 0.59% while the bulk moved mixed, 58% rose versus 42% fell. The typical alt swung about 7.65% from its high to low. So you got a down day for Bitcoin, but the alt crowd was mostly holding ground, with a slight edge to the upside. That's the snapshot.",
-    "status": "published",
-    "postId": 392902483960848,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/392902483960848?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "bfc5e1d260becf61",
-      "sourceSnapshot": {
-        "btcChangePercent": -1.64,
-        "altsMedianChangePercent": 0.59,
-        "altsCount": 19,
-        "breadthUpPct": 58,
-        "breadthDownPct": 42,
-        "medianRangePct": 7.65,
-        "direction": "mixed",
-        "leadership": "alts-ahead"
-      },
-      "sourceFetchedAt": "2026-11-27T21:24:16.761Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
