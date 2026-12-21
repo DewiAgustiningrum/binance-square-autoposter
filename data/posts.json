@@ -1,5 +1,82 @@
 [
   {
+    "id": "120f75e9-8ffa-4aef-a78f-d12ed000fdf0",
+    "date": "2026-12-21T05:49:27.839Z",
+    "theme": "leaders-laggards",
+    "text": "$STRK jumped 13.9% to $0.05323, hitting a high of $0.05641, while $ONDO slid 14.3% down to $0.1869, barely touching its low of $0.1818. Meanwhile $HYPE inched up 2.4% to $67.39, trading between $65.47 and $68.41. Quote volume topped $37 M for $STRK and $24.9 M for $ONDO.",
+    "status": "published",
+    "postId": 401166207291914,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/401166207291914?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "e5c8ce6a1683b458",
+      "sourceSnapshot": {
+        "leaders": [
+          {
+            "symbol": "STRKUSDT",
+            "cashtag": "$STRK",
+            "lastPrice": 0.05323,
+            "priceChangePercent": 13.861,
+            "highPrice": 0.05641,
+            "lowPrice": 0.04675,
+            "quoteVolume": 37393396.1118431
+          },
+          {
+            "symbol": "INITUSDT",
+            "cashtag": "$INIT",
+            "lastPrice": 0.3191,
+            "priceChangePercent": 11.204,
+            "highPrice": 0.34351,
+            "lowPrice": 0.28,
+            "quoteVolume": 14126211.357636
+          },
+          {
+            "symbol": "HYPEUSDT",
+            "cashtag": "$HYPE",
+            "lastPrice": 67.39,
+            "priceChangePercent": 2.37,
+            "highPrice": 68.41,
+            "lowPrice": 65.47,
+            "quoteVolume": 28004282.23394
+          }
+        ],
+        "laggards": [
+          {
+            "symbol": "ONDOUSDT",
+            "cashtag": "$ONDO",
+            "lastPrice": 0.1869,
+            "priceChangePercent": -14.345,
+            "highPrice": 0.2233,
+            "lowPrice": 0.1818,
+            "quoteVolume": 24886445.86915
+          },
+          {
+            "symbol": "RESOLVUSDT",
+            "cashtag": "$RESOLV",
+            "lastPrice": 0.01085,
+            "priceChangePercent": -12.217,
+            "highPrice": 0.01404,
+            "lowPrice": 0.01004,
+            "quoteVolume": 16058584.787842
+          },
+          {
+            "symbol": "FETUSDT",
+            "cashtag": "$FET",
+            "lastPrice": 0.0794,
+            "priceChangePercent": -5.251,
+            "highPrice": 0.0871,
+            "lowPrice": 0.0783,
+            "quoteVolume": 13211084.19513
+          }
+        ]
+      },
+      "sourceFetchedAt": "2026-12-21T05:49:27.478Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "da729da1-0ac3-4b6f-915b-e1bf601ccdc1",
     "date": "2026-12-20T12:29:22.735Z",
     "theme": "market-regime",
@@ -1289,34 +1366,6 @@
         }
       ],
       "sourceFetchedAt": "2026-11-29T20:38:06.700Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "21097d99-2158-4a37-9337-d890afc31c61",
-    "date": "2026-11-29T07:36:55.690Z",
-    "theme": "breakout-watch",
-    "text": "$WLFI is sitting at $0.0175 after a 12% drop. Its 24-hour swing hit about 36.6%, which is roughly 58% wider than the typical week-long range. That's a noticeably wider move compared to its norm.",
-    "status": "published",
-    "postId": 393406940827101,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/393406940827101?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "23b233a2553b86fe",
-      "sourceSnapshot": [
-        {
-          "symbol": "WLFIUSDT",
-          "cashtag": "$WLFI",
-          "lastPrice": 0.0175,
-          "priceChangePercent": -12.06,
-          "last24hRangePct": 36.57142857142857,
-          "avgRangePct": 23.172385020708877,
-          "ratio": 1.578233252155319
-        }
-      ],
-      "sourceFetchedAt": "2026-11-29T07:36:55.139Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
