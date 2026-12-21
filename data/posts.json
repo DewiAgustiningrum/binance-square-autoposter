@@ -1,5 +1,54 @@
 [
   {
+    "id": "37b090bc-ba0a-4690-a9a8-8e887a191e90",
+    "date": "2026-12-21T15:38:32.948Z",
+    "theme": "daily-recap",
+    "text": "$BTC slipped to $45,040, down 2.89% after peaking at $46,999.8 and testing $44,673.05. $ETH fell harder, closing at $1,478.21, a 3.57% drop, with its 24-hour swing from $1,470 to $1,559.13, the widest move of the three. $BNB nudged lower to $439.1, down 2.36%, after bouncing between $436.4 and $454.6. The heaviest USDT flow was into $BTC, pulling in about $831.6 M in quote volume.",
+    "status": "published",
+    "postId": 401310980590974,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/401310980590974?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "485df94bc527a203",
+      "sourceSnapshot": [
+        {
+          "symbol": "BTCUSDT",
+          "cashtag": "$BTC",
+          "lastPrice": 45040,
+          "priceChangePercent": -2.893,
+          "highPrice": 46999.8,
+          "lowPrice": 44673.05,
+          "volume": 18213.35758,
+          "quoteVolume": 831626225.7061305
+        },
+        {
+          "symbol": "ETHUSDT",
+          "cashtag": "$ETH",
+          "lastPrice": 1478.21,
+          "priceChangePercent": -3.57,
+          "highPrice": 1559.13,
+          "lowPrice": 1470,
+          "volume": 295326.2941,
+          "quoteVolume": 445744440.9625
+        },
+        {
+          "symbol": "BNBUSDT",
+          "cashtag": "$BNB",
+          "lastPrice": 439.1,
+          "priceChangePercent": -2.357,
+          "highPrice": 454.6,
+          "lowPrice": 436.4,
+          "volume": 79576.346,
+          "quoteVolume": 35379986.1139
+        }
+      ],
+      "sourceFetchedAt": "2026-12-21T15:38:32.342Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "120f75e9-8ffa-4aef-a78f-d12ed000fdf0",
     "date": "2026-12-21T05:49:27.839Z",
     "theme": "leaders-laggards",
@@ -1320,52 +1369,6 @@
         "altsCount": 19
       },
       "sourceFetchedAt": "2026-11-30T08:35:02.233Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "56caad99-8149-4928-9867-d85970deaae5",
-    "date": "2026-11-29T20:38:07.431Z",
-    "theme": "quiet-movers",
-    "text": "$SOXLB is sitting at $39.36 and its 24-hour swing was about 52% tighter than its weekly norm. $NEAR held steady around $2.98, moving roughly 27% less than usual. $XRP barely budged, last at $0.9437, with a range about 21% tighter than its typical day. All three logged positive price changes: +9.1% for $SOXLB, +1.6% for $NEAR and +0.8% for $XRP.",
-    "status": "published",
-    "postId": 393598927092814,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/393598927092814?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "44ace05813267a2a",
-      "sourceSnapshot": [
-        {
-          "symbol": "SOXLBUSDT",
-          "cashtag": "$SOXLB",
-          "lastPrice": 39.36,
-          "priceChangePercent": 9.121,
-          "last24hRangePct": 9.606099110546381,
-          "avgRangePct": 19.904618789161542,
-          "ratio": 0.48260653531215036
-        },
-        {
-          "symbol": "NEARUSDT",
-          "cashtag": "$NEAR",
-          "lastPrice": 2.98,
-          "priceChangePercent": 1.637,
-          "last24hRangePct": 5.973154362416105,
-          "avgRangePct": 8.2328001078811,
-          "ratio": 0.7255313239900141
-        },
-        {
-          "symbol": "XRPUSDT",
-          "cashtag": "$XRP",
-          "lastPrice": 0.9437,
-          "priceChangePercent": 0.769,
-          "last24hRangePct": 4.344601038465618,
-          "avgRangePct": 5.501400548957432,
-          "ratio": 0.7897263614606215
-        }
-      ],
-      "sourceFetchedAt": "2026-11-29T20:38:06.700Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
