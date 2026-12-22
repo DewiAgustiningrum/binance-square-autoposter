@@ -1,5 +1,51 @@
 [
   {
+    "id": "7b278b77-cb09-4d72-8065-fa89efcd1d5d",
+    "date": "2026-12-22T14:13:41.635Z",
+    "theme": "quiet-movers",
+    "text": "$BTC barely budged, holding around $45,364.53. Its 24-hour swing was about 47% tighter than the week's average, so the market stayed pretty flat.\n\n$XRP slipped a touch to $0.742, down 1.34% on the day. The token's range was also roughly 47% tighter than usual, keeping the price corridor narrow.\n\n$SOL hovered near $57.43, down 0.31%. Its daily range was about 45% tighter than the past week, meaning the price moved within a tighter band than we normally see.",
+    "status": "published",
+    "postId": 401644021396320,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/401644021396320?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "242561abfe3c0414",
+      "sourceSnapshot": [
+        {
+          "symbol": "BTCUSDT",
+          "cashtag": "$BTC",
+          "lastPrice": 45364.53,
+          "priceChangePercent": 0.835,
+          "last24hRangePct": 3.1943676601162596,
+          "avgRangePct": 6.084193623816691,
+          "ratio": 0.5250272850640136
+        },
+        {
+          "symbol": "XRPUSDT",
+          "cashtag": "$XRP",
+          "lastPrice": 0.742,
+          "priceChangePercent": -1.343,
+          "last24hRangePct": 3.045822102425885,
+          "avgRangePct": 5.711609264560691,
+          "ratio": 0.5332686395976974
+        },
+        {
+          "symbol": "SOLUSDT",
+          "cashtag": "$SOL",
+          "lastPrice": 57.43,
+          "priceChangePercent": -0.312,
+          "last24hRangePct": 3.552150444018804,
+          "avgRangePct": 6.51386370042979,
+          "ratio": 0.5453215798458341
+        }
+      ],
+      "sourceFetchedAt": "2026-12-22T14:13:40.822Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "41ab5faa-c764-4a04-a98d-6739f73c1d72",
     "date": "2026-12-22T00:44:05.374Z",
     "theme": "tokenized-stocks",
@@ -1364,33 +1410,6 @@
         }
       ],
       "sourceFetchedAt": "2026-12-04T07:59:34.914Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "e8ca61b5-626a-4b62-8c19-28a40ff49af3",
-    "date": "2026-12-03T07:38:15.725Z",
-    "theme": "market-regime",
-    "text": "$BTC fell 5.87% in the last 24 h. The alt crowd took a hit too, median alt down 5.21% and 74% of the 19 alts were lower, while only 21% managed to rise. That's a pretty broad sell-off. The typical alt's range was about 8.94% from high to low, so they were moving around a decent amount.\n\nOverall the drop was fairly uniform across the market, and $BTC held up about the same as the median alt, neither side really out-performed the other.\n\nBottom line: a broad decline with $BTC and the median alt moving in lockstep, and most alts sliding down.",
-    "status": "published",
-    "postId": 394822845604671,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/394822845604671?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "2a202315a82f1a24",
-      "sourceSnapshot": {
-        "btcChangePercent": -5.87,
-        "altsMedianChangePercent": -5.21,
-        "altsCount": 19,
-        "breadthUpPct": 21,
-        "breadthDownPct": 74,
-        "medianRangePct": 8.94,
-        "direction": "broad-down",
-        "leadership": "in-line"
-      },
-      "sourceFetchedAt": "2026-12-03T07:38:15.110Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
