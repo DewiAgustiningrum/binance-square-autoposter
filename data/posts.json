@@ -1,5 +1,51 @@
 [
   {
+    "id": "41ab5faa-c764-4a04-a98d-6739f73c1d72",
+    "date": "2026-12-22T00:44:05.374Z",
+    "theme": "tokenized-stocks",
+    "text": "$SNDKB is sitting at 91.13 USDT, up 0.132% on the day. It bounced between 87.8 and 94.23, a 7.06% swing, and pulled in the biggest 24-hour flow, about 13.55 million USDT.\n\nMicron's token $MUB nudged higher to 794.94 USDT, +0.189%. The range was tighter at 4.84%, from 782.74 up to 821.24, with roughly 6.54 million USDT changing hands.\n\nTesla's $TSLAB slipped to 392.58 USDT, down 0.292%, marking the largest absolute price move among the three. Its 24-hour high was 406.16 and low 391.65, a 3.70% band, with about 2.68 million USDT traded.",
+    "status": "published",
+    "postId": 401445052513894,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/401445052513894?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "319923adca76d9bc",
+      "sourceSnapshot": [
+        {
+          "cashtag": "$SNDKB",
+          "name": "Sandisk",
+          "lastPriceUSDT": 91.13,
+          "priceChangePercent": 0.132,
+          "highPrice": 94.23,
+          "lowPrice": 87.8,
+          "volumeUSDT": 13547192
+        },
+        {
+          "cashtag": "$MUB",
+          "name": "Micron",
+          "lastPriceUSDT": 794.94,
+          "priceChangePercent": 0.189,
+          "highPrice": 821.24,
+          "lowPrice": 782.74,
+          "volumeUSDT": 6542956
+        },
+        {
+          "cashtag": "$TSLAB",
+          "name": "Tesla",
+          "lastPriceUSDT": 392.58,
+          "priceChangePercent": -0.292,
+          "highPrice": 406.16,
+          "lowPrice": 391.65,
+          "volumeUSDT": 2683463
+        }
+      ],
+      "sourceFetchedAt": "2026-12-22T00:44:04.704Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "37b090bc-ba0a-4690-a9a8-8e887a191e90",
     "date": "2026-12-21T15:38:32.948Z",
     "theme": "daily-recap",
@@ -1345,30 +1391,6 @@
         "leadership": "in-line"
       },
       "sourceFetchedAt": "2026-12-03T07:38:15.110Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "e7ed6f72-24b4-45ca-8fbc-2d05aa3554b3",
-    "date": "2026-11-30T08:35:02.993Z",
-    "theme": "relative-strength",
-    "text": "$ETH is gaining a touch on $BTC, up 0.614% in BTC terms while $BTC itself rose 1.161% in USD. The median alt in the 24-hour basket outpaced $BTC, climbing 2.134% across 19 coins. So $BTC beat the broad market but still lagged the typical alt, and $ETH is tightening the gap against $BTC. Concrete: $ETH/BTC is now 0.02787.",
-    "status": "published",
-    "postId": 393775119170994,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/393775119170994?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "59300b6737ef995a",
-      "sourceSnapshot": {
-        "ethBtcPrice": 0.02787,
-        "ethBtcChangePercent": 0.614,
-        "btcChangePercent": 1.161,
-        "altsMedianChangePercent": 2.134,
-        "altsCount": 19
-      },
-      "sourceFetchedAt": "2026-11-30T08:35:02.233Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
