@@ -1,5 +1,51 @@
 [
   {
+    "id": "7a6756bf-cf5f-4b52-ad19-cbfc050daaa1",
+    "date": "2026-12-23T06:09:43.760Z",
+    "theme": "breakout-watch",
+    "text": "$ZEC's price swung about 4.3 times its usual daily range, jumping 18.6% to end around 711.7 USDT.\n\n$BTC moved roughly twice as far as it normally does, up 5.2% and covering a 10.3% range in the last 24 hours.\n\n$BNB's day was noticeably wider too, with a 7.99% swing and a 2.7% gain, ending near 449.5 USDT.",
+    "status": "published",
+    "postId": 401878976733629,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/401878976733629?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "88d93d22b25b0706",
+      "sourceSnapshot": [
+        {
+          "symbol": "ZECUSDT",
+          "cashtag": "$ZEC",
+          "lastPrice": 711.7,
+          "priceChangePercent": 18.617,
+          "last24hRangePct": 36.06350098342232,
+          "avgRangePct": 8.380976993562543,
+          "ratio": 4.303018730527816
+        },
+        {
+          "symbol": "BTCUSDT",
+          "cashtag": "$BTC",
+          "lastPrice": 47160.76,
+          "priceChangePercent": 5.178,
+          "last24hRangePct": 10.303114492128142,
+          "avgRangePct": 5.006923640994499,
+          "ratio": 2.0577734415142164
+        },
+        {
+          "symbol": "BNBUSDT",
+          "cashtag": "$BNB",
+          "lastPrice": 449.5,
+          "priceChangePercent": 2.696,
+          "last24hRangePct": 7.986651835372643,
+          "avgRangePct": 4.087673134262613,
+          "ratio": 1.9538381795816895
+        }
+      ],
+      "sourceFetchedAt": "2026-12-23T06:09:43.021Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "7b278b77-cb09-4d72-8065-fa89efcd1d5d",
     "date": "2026-12-22T14:13:41.635Z",
     "theme": "quiet-movers",
@@ -1364,52 +1410,6 @@
         ]
       },
       "sourceFetchedAt": "2026-12-04T20:56:38.629Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "13312ef4-ff63-4c91-8ad3-f3b8c16ec238",
-    "date": "2026-12-04T07:59:35.757Z",
-    "theme": "tokenized-stocks",
-    "text": "$CBRSB slipped to 117.24 USDT, down 4.946% in 24 h, that's the biggest absolute move among the three. $TSLAB held near its low of 413.12 USDT, trading at 413.76 USDT after a 2.704% dip, still within a tight 4.26% range. Meanwhile Sandisk's token $SNDKB actually rose, up 3.795% to 95.17 USDT, and its 24 h swing hit the widest band at 19.76% while pulling in 16,825,908 USDT of volume. The $SNDKB volume tops the three.",
-    "status": "published",
-    "postId": 395181983754632,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/395181983754632?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "e7808017d8b65f96",
-      "sourceSnapshot": [
-        {
-          "cashtag": "$CBRSB",
-          "name": "Cerebras",
-          "lastPriceUSDT": 117.24,
-          "priceChangePercent": -4.946,
-          "highPrice": 131.27,
-          "lowPrice": 116.33,
-          "volumeUSDT": 1810083
-        },
-        {
-          "cashtag": "$TSLAB",
-          "name": "Tesla",
-          "lastPriceUSDT": 413.76,
-          "priceChangePercent": -2.704,
-          "highPrice": 430.76,
-          "lowPrice": 413.12,
-          "volumeUSDT": 3995329
-        },
-        {
-          "cashtag": "$SNDKB",
-          "name": "Sandisk",
-          "lastPriceUSDT": 95.17,
-          "priceChangePercent": 3.795,
-          "highPrice": 107.81,
-          "lowPrice": 89,
-          "volumeUSDT": 16825908
-        }
-      ],
-      "sourceFetchedAt": "2026-12-04T07:59:34.914Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
