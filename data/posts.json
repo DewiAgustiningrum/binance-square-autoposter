@@ -1,5 +1,82 @@
 [
   {
+    "id": "a11c935c-9eed-472d-be50-c6c5e17654b3",
+    "date": "2026-12-23T13:57:11.712Z",
+    "theme": "leaders-laggards",
+    "text": "$HOME surged 25.8% to $0.0078, flashing a high of $0.0084 after a volatile swing from $0.00589. $ZEC jumped 17.7% up to $713, touching $845 at its peak while staying above $588.3 on the low side. Meanwhile $SOXLB slipped 1.776% to $36.51, unable to break its recent low of $35.85 and closing below the $39.29 high.",
+    "status": "published",
+    "postId": 401993860834493,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/401993860834493?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "778bae3f3ad4b000",
+      "sourceSnapshot": {
+        "leaders": [
+          {
+            "symbol": "HOMEUSDT",
+            "cashtag": "$HOME",
+            "lastPrice": 0.0078,
+            "priceChangePercent": 25.806,
+            "highPrice": 0.0084,
+            "lowPrice": 0.00589,
+            "quoteVolume": 21364092.21975
+          },
+          {
+            "symbol": "ZECUSDT",
+            "cashtag": "$ZEC",
+            "lastPrice": 713,
+            "priceChangePercent": 17.676,
+            "highPrice": 845,
+            "lowPrice": 588.3,
+            "quoteVolume": 354680115.05782
+          },
+          {
+            "symbol": "STRKUSDT",
+            "cashtag": "$STRK",
+            "lastPrice": 0.05315,
+            "priceChangePercent": 14.919,
+            "highPrice": 0.0579,
+            "lowPrice": 0.04596,
+            "quoteVolume": 36420205.7513327
+          }
+        ],
+        "laggards": [
+          {
+            "symbol": "SOXLBUSDT",
+            "cashtag": "$SOXLB",
+            "lastPrice": 36.51,
+            "priceChangePercent": -1.776,
+            "highPrice": 39.29,
+            "lowPrice": 35.85,
+            "quoteVolume": 48640726.20472
+          },
+          {
+            "symbol": "PEPEUSDT",
+            "cashtag": "$PEPE",
+            "lastPrice": 0.00000385,
+            "priceChangePercent": -0.517,
+            "highPrice": 0.00000416,
+            "lowPrice": 0.00000381,
+            "quoteVolume": 23805914.1148405
+          },
+          {
+            "symbol": "SNDKBUSDT",
+            "cashtag": "$SNDKB",
+            "lastPrice": 85.34,
+            "priceChangePercent": 0.164,
+            "highPrice": 87.59,
+            "lowPrice": 83.79,
+            "quoteVolume": 16961551.9335
+          }
+        ]
+      },
+      "sourceFetchedAt": "2026-12-23T13:57:11.092Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "7a6756bf-cf5f-4b52-ad19-cbfc050daaa1",
     "date": "2026-12-23T06:09:43.760Z",
     "theme": "breakout-watch",
@@ -1333,83 +1410,6 @@
         }
       ],
       "sourceFetchedAt": "2026-12-05T07:56:53.068Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "ec6710f7-bc67-438f-88d3-5b59db38c504",
-    "date": "2026-12-04T20:56:39.384Z",
-    "theme": "leaders-laggards",
-    "text": "$ZEC jumped 3.2% to $963, hitting a high of $979.78, while $SOXLB plunged 19.3% down to $38.22 after sliding from $49.85. Meanwhile $HYPE slipped 1.9% to $63.2, barely touching its $67.07 peak. Volume's still hefty, $ZEC traded about $374 M, $SOXLB around $68 M, $HYPE roughly $82 M.",
-    "status": "published",
-    "postId": 395372954903588,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/395372954903588?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "355598007587bf0f",
-      "sourceSnapshot": {
-        "leaders": [
-          {
-            "symbol": "ZECUSDT",
-            "cashtag": "$ZEC",
-            "lastPrice": 963,
-            "priceChangePercent": 3.223,
-            "highPrice": 979.78,
-            "lowPrice": 868.09,
-            "quoteVolume": 374307917.69462
-          },
-          {
-            "symbol": "HYPEUSDT",
-            "cashtag": "$HYPE",
-            "lastPrice": 63.2,
-            "priceChangePercent": -1.924,
-            "highPrice": 67.07,
-            "lowPrice": 60.7,
-            "quoteVolume": 81662566.3372
-          },
-          {
-            "symbol": "ADAUSDT",
-            "cashtag": "$ADA",
-            "lastPrice": 0.1349,
-            "priceChangePercent": -3.505,
-            "highPrice": 0.1443,
-            "lowPrice": 0.1318,
-            "quoteVolume": 30900529.6059
-          }
-        ],
-        "laggards": [
-          {
-            "symbol": "SOXLBUSDT",
-            "cashtag": "$SOXLB",
-            "lastPrice": 38.22,
-            "priceChangePercent": -19.282,
-            "highPrice": 49.85,
-            "lowPrice": 37.06,
-            "quoteVolume": 68194484.73318
-          },
-          {
-            "symbol": "KORUBUSDT",
-            "cashtag": "$KORUB",
-            "lastPrice": 7.61,
-            "priceChangePercent": -14.686,
-            "highPrice": 9.37,
-            "lowPrice": 7.07,
-            "quoteVolume": 43794852.5045
-          },
-          {
-            "symbol": "STRKUSDT",
-            "cashtag": "$STRK",
-            "lastPrice": 0.03279,
-            "priceChangePercent": -10.654,
-            "highPrice": 0.03875,
-            "lowPrice": 0.03032,
-            "quoteVolume": 33608531.9902812
-          }
-        ]
-      },
-      "sourceFetchedAt": "2026-12-04T20:56:38.629Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
