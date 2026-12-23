@@ -1,5 +1,32 @@
 [
   {
+    "id": "667db224-de26-4635-8579-941351ef792a",
+    "date": "2026-12-23T23:07:27.566Z",
+    "theme": "market-regime",
+    "text": "$BTC dropped 3.46% in the last 24 h. Most alts were down too, with 63% losing ground and the median alt slipping 1.87%, so the typical alt held up better than BTC. The move was mixed, only 37% of the 19 alts managed to climb. Still, the spread was pretty tight: the median 24-hour high-low range sat at 7.22%.",
+    "status": "published",
+    "postId": 402129094123084,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/402129094123084?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "67292af2c0bfe722",
+      "sourceSnapshot": {
+        "btcChangePercent": -3.46,
+        "altsMedianChangePercent": -1.87,
+        "altsCount": 19,
+        "breadthUpPct": 37,
+        "breadthDownPct": 63,
+        "medianRangePct": 7.22,
+        "direction": "mixed",
+        "leadership": "alts-ahead"
+      },
+      "sourceFetchedAt": "2026-12-23T23:07:26.990Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "a11c935c-9eed-472d-be50-c6c5e17654b3",
     "date": "2026-12-23T13:57:11.712Z",
     "theme": "leaders-laggards",
@@ -1364,52 +1391,6 @@
         }
       ],
       "sourceFetchedAt": "2026-12-05T20:37:00.645Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "aa5e3bd2-9a1f-4cd8-8433-77d77b3fc552",
-    "date": "2026-12-05T07:56:53.904Z",
-    "theme": "breakout-watch",
-    "text": "$BNB slid to $442.98, down 11.68% in 24 h. Its price swung about 5.7 times its typical daily range, a 25.7% spread versus the usual 4.5%.\n\n$DOGE is sitting at $0.04624 after a 16.38% drop. It bounced around a 29.3% band, roughly 5.2 times what you'd expect in a normal day.\n\n$XRP ended the session at $0.7462, off 9.96%. The token's range hit 25.3%, nearly 5 times its average 5.1% swing.",
-    "status": "published",
-    "postId": 395535216065892,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/395535216065892?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "0172c9dd48daa7dc",
-      "sourceSnapshot": [
-        {
-          "symbol": "BNBUSDT",
-          "cashtag": "$BNB",
-          "lastPrice": 442.98,
-          "priceChangePercent": -11.681,
-          "last24hRangePct": 25.701514775266954,
-          "avgRangePct": 4.497465298801048,
-          "ratio": 5.71466661057253
-        },
-        {
-          "symbol": "DOGEUSDT",
-          "cashtag": "$DOGE",
-          "lastPrice": 0.04624,
-          "priceChangePercent": -16.383,
-          "last24hRangePct": 29.31891891891891,
-          "avgRangePct": 5.676963408608474,
-          "ratio": 5.164542521880638
-        },
-        {
-          "symbol": "XRPUSDT",
-          "cashtag": "$XRP",
-          "lastPrice": 0.7462,
-          "priceChangePercent": -9.955,
-          "last24hRangePct": 25.274725274725274,
-          "avgRangePct": 5.082663905927028,
-          "ratio": 4.972731965466329
-        }
-      ],
-      "sourceFetchedAt": "2026-12-05T07:56:53.068Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
