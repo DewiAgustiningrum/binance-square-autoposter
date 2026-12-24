@@ -1,5 +1,51 @@
 [
   {
+    "id": "78386772-1d97-457e-9a3e-001aac592836",
+    "date": "2026-12-24T23:01:25.562Z",
+    "theme": "tokenized-stocks",
+    "text": "$CBRSB slipped to 130.1 USDT, down about 1.07% after testing a high of 134.2 USDT and a low of 127.33 USDT. Its 24-hour range is the widest at roughly 5.28%, so the move felt a bit stretched.\n\nTesla's token $TSLAB held near 392.9 USDT, only a 0.42% dip. The price bounced between 391.81 USDT and 399.49 USDT, giving it the tightest range of the three at just under 2%.\n\nCircle's token $CRCLB was the most active, up 2.09% to 47.8 USDT. It swung from 46.65 USDT to 48.77 USDT, a 4.44% spread, and logged the biggest 24-hour volume at 6,075,657 USDT.",
+    "status": "published",
+    "postId": 402481505641618,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/402481505641618?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "e3088df277d01ca6",
+      "sourceSnapshot": [
+        {
+          "cashtag": "$CBRSB",
+          "name": "Cerebras",
+          "lastPriceUSDT": 130.1,
+          "priceChangePercent": -1.065,
+          "highPrice": 134.2,
+          "lowPrice": 127.33,
+          "volumeUSDT": 424942
+        },
+        {
+          "cashtag": "$TSLAB",
+          "name": "Tesla",
+          "lastPriceUSDT": 392.89,
+          "priceChangePercent": -0.416,
+          "highPrice": 399.49,
+          "lowPrice": 391.81,
+          "volumeUSDT": 598720
+        },
+        {
+          "cashtag": "$CRCLB",
+          "name": "Circle",
+          "lastPriceUSDT": 47.8,
+          "priceChangePercent": 2.093,
+          "highPrice": 48.77,
+          "lowPrice": 46.65,
+          "volumeUSDT": 6075657
+        }
+      ],
+      "sourceFetchedAt": "2026-12-24T23:01:24.559Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "eaf87089-4e9b-48d5-aa0a-6e93b55adf27",
     "date": "2026-12-24T06:16:18.940Z",
     "theme": "relative-strength",
@@ -1342,33 +1388,6 @@
         }
       ],
       "sourceFetchedAt": "2026-12-06T20:38:21.023Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "d440c701-05e3-47b3-bdf4-5f031d1809c1",
-    "date": "2026-12-06T07:43:05.783Z",
-    "theme": "market-regime",
-    "text": "$BTC slipped 2.14% in the last 24 h. Meanwhile the median alt actually rose 0.24%, so the typical alt held up better than Bitcoin.\n\n58% of the 19 alts we're watching were up versus 42% down, so most alts were gaining even though the market was mixed.\n\nThe typical alt's 24-hour high-low swing was 11.49%.\n\nAll in all, Bitcoin took the hit while the broader alt crowd managed to stay afloat and even push a bit higher.",
-    "status": "published",
-    "postId": 395885717421622,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/395885717421622?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "2640affb0dc40d55",
-      "sourceSnapshot": {
-        "btcChangePercent": -2.14,
-        "altsMedianChangePercent": 0.24,
-        "altsCount": 19,
-        "breadthUpPct": 58,
-        "breadthDownPct": 42,
-        "medianRangePct": 11.49,
-        "direction": "mixed",
-        "leadership": "alts-ahead"
-      },
-      "sourceFetchedAt": "2026-12-06T07:43:05.161Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
