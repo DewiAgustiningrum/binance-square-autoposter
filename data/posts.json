@@ -1,5 +1,82 @@
 [
   {
+    "id": "8c51ea94-5e4b-433e-8499-90c81ac4a6d7",
+    "date": "2026-12-25T14:04:41.044Z",
+    "theme": "leaders-laggards",
+    "text": "$ZEC jumped 7.34% to hit 809 USDT, flashing a high of 827.3 while volume topped $184 M. Meanwhile $SOXLB slipped 3.8% to 38.21, barely breaking 40.63 on the upside and dragging $18 M in trade. $STRK added a modest 4.38% gain, ending at 0.06268 USDT after touching 0.06841. The day's story: a solid rise for $ZEC and $STRK versus a pull-back for $SOXLB.",
+    "status": "published",
+    "postId": 402703490376657,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/402703490376657?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "e95e1103dd53d1cc",
+      "sourceSnapshot": {
+        "leaders": [
+          {
+            "symbol": "ZECUSDT",
+            "cashtag": "$ZEC",
+            "lastPrice": 809,
+            "priceChangePercent": 7.337,
+            "highPrice": 827.3,
+            "lowPrice": 742.6,
+            "quoteVolume": 184697518.583
+          },
+          {
+            "symbol": "STRKUSDT",
+            "cashtag": "$STRK",
+            "lastPrice": 0.06268,
+            "priceChangePercent": 4.38,
+            "highPrice": 0.06841,
+            "lowPrice": 0.06003,
+            "quoteVolume": 39915099.1023126
+          },
+          {
+            "symbol": "PUMPUSDT",
+            "cashtag": "$PUMP",
+            "lastPrice": 0.003091,
+            "priceChangePercent": 3.413,
+            "highPrice": 0.003275,
+            "lowPrice": 0.002957,
+            "quoteVolume": 17777931.325033
+          }
+        ],
+        "laggards": [
+          {
+            "symbol": "SOXLBUSDT",
+            "cashtag": "$SOXLB",
+            "lastPrice": 38.21,
+            "priceChangePercent": -3.802,
+            "highPrice": 40.63,
+            "lowPrice": 37.97,
+            "quoteVolume": 18225335.50271
+          },
+          {
+            "symbol": "WLDUSDT",
+            "cashtag": "$WLD",
+            "lastPrice": 0.2593,
+            "priceChangePercent": -2.445,
+            "highPrice": 0.2691,
+            "lowPrice": 0.254,
+            "quoteVolume": 13110201.85808
+          },
+          {
+            "symbol": "ENAUSDT",
+            "cashtag": "$ENA",
+            "lastPrice": 0.1308,
+            "priceChangePercent": -1.208,
+            "highPrice": 0.1368,
+            "lowPrice": 0.1262,
+            "quoteVolume": 30619586.278464
+          }
+        ]
+      },
+      "sourceFetchedAt": "2026-12-25T14:04:40.502Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "a6fb55df-f9b4-46df-a142-1ae8e5711aa1",
     "date": "2026-12-25T06:16:59.013Z",
     "theme": "quiet-movers",
@@ -1320,83 +1397,6 @@
         "altsCount": 19
       },
       "sourceFetchedAt": "2026-12-08T02:12:08.164Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "17f60746-ae2e-433a-8fc6-50191ee9c9a2",
-    "date": "2026-12-07T08:25:42.501Z",
-    "theme": "leaders-laggards",
-    "text": "$BTC jumped 9.68% to $48,137, trading between $43,661 and $48,468 with over $2.3 B in volume. Meanwhile $STRK fell 7.04% to $0.0604, its low hit $0.0522 after a high of $0.073 and $124 M moved through it. Even $PEPE managed an 18.85% rise to $0.00000372, squeezing past $0.00000311 on $103 M of trades. The top gainer surged while the top loser slipped over the last 24 hours.",
-    "status": "published",
-    "postId": 396250084145955,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/396250084145955?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "9a5fde887942229d",
-      "sourceSnapshot": {
-        "leaders": [
-          {
-            "symbol": "PEPEUSDT",
-            "cashtag": "$PEPE",
-            "lastPrice": 0.00000372,
-            "priceChangePercent": 18.85,
-            "highPrice": 0.00000375,
-            "lowPrice": 0.00000311,
-            "quoteVolume": 102717020.14038152
-          },
-          {
-            "symbol": "BTCUSDT",
-            "cashtag": "$BTC",
-            "lastPrice": 48137.11,
-            "priceChangePercent": 9.676,
-            "highPrice": 48468.28,
-            "lowPrice": 43660.78,
-            "quoteVolume": 2312940836.72462
-          },
-          {
-            "symbol": "DOGEUSDT",
-            "cashtag": "$DOGE",
-            "lastPrice": 0.05012,
-            "priceChangePercent": 9.241,
-            "highPrice": 0.05046,
-            "lowPrice": 0.04562,
-            "quoteVolume": 45283668.70639
-          }
-        ],
-        "laggards": [
-          {
-            "symbol": "STRKUSDT",
-            "cashtag": "$STRK",
-            "lastPrice": 0.06037,
-            "priceChangePercent": -7.037,
-            "highPrice": 0.073,
-            "lowPrice": 0.05218,
-            "quoteVolume": 123905219.4205101
-          },
-          {
-            "symbol": "ALGOUSDT",
-            "cashtag": "$ALGO",
-            "lastPrice": 0.1201,
-            "priceChangePercent": -1.152,
-            "highPrice": 0.1405,
-            "lowPrice": 0.1166,
-            "quoteVolume": 25332300.6844
-          },
-          {
-            "symbol": "ZECUSDT",
-            "cashtag": "$ZEC",
-            "lastPrice": 812.6,
-            "priceChangePercent": -0.526,
-            "highPrice": 859.2,
-            "lowPrice": 783,
-            "quoteVolume": 194955500.52103
-          }
-        ]
-      },
-      "sourceFetchedAt": "2026-12-07T08:25:41.736Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
