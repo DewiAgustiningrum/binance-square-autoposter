@@ -1,5 +1,51 @@
 [
   {
+    "id": "a6fb55df-f9b4-46df-a142-1ae8e5711aa1",
+    "date": "2026-12-25T06:16:59.013Z",
+    "theme": "quiet-movers",
+    "text": "$HYPE is sitting at $70.88, up about 2.5% in the last day. Its 24-hour swing was only 4.05%, which is roughly 35% tighter than the typical week-long range.\n\n$SOL nudged higher to $61.74, gaining 3.4%. The token's daily range came in at 4.42%, about 30% narrower than usual.\n\n$ETH closed the session at $1,574.13, up 1.7%. Its price moved within a 4.91% band, making the day roughly 26% tighter than the average swing.\n\nAll three showed a noticeably tighter range than they normally do.",
+    "status": "published",
+    "postId": 402588548375920,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/402588548375920?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "eb20f011fc5cb414",
+      "sourceSnapshot": [
+        {
+          "symbol": "HYPEUSDT",
+          "cashtag": "$HYPE",
+          "lastPrice": 70.88,
+          "priceChangePercent": 2.472,
+          "last24hRangePct": 4.04909706546276,
+          "avgRangePct": 6.243500171865739,
+          "ratio": 0.6485299838236046
+        },
+        {
+          "symbol": "SOLUSDT",
+          "cashtag": "$SOL",
+          "lastPrice": 61.74,
+          "priceChangePercent": 3.417,
+          "last24hRangePct": 4.421768707482988,
+          "avgRangePct": 6.2859334307308785,
+          "ratio": 0.7034386787912356
+        },
+        {
+          "symbol": "ETHUSDT",
+          "cashtag": "$ETH",
+          "lastPrice": 1574.13,
+          "priceChangePercent": 1.744,
+          "last24hRangePct": 4.906837427658453,
+          "avgRangePct": 6.609647969478767,
+          "ratio": 0.7423750024686115
+        }
+      ],
+      "sourceFetchedAt": "2026-12-25T06:16:58.377Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "78386772-1d97-457e-9a3e-001aac592836",
     "date": "2026-12-24T23:01:25.562Z",
     "theme": "tokenized-stocks",
@@ -1351,43 +1397,6 @@
         ]
       },
       "sourceFetchedAt": "2026-12-07T08:25:41.736Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "f6189018-bc11-425e-86b2-177b570a9057",
-    "date": "2026-12-06T20:38:21.832Z",
-    "theme": "quiet-movers",
-    "text": "$ZEC is sitting at $839.03, up about 1.23% in the last 24 h. Its daily swing was roughly 42% tighter than usual, so the price stayed in a narrower band than the week before.\n\n$NEAR traded around $2.974 and jumped 7.44% today. The token's range was about 26% tighter than its typical 7-day swing, meaning it moved less wildly than it normally does.\n\nBoth coins showed a somewhat tighter range, with $ZEC's spread at 9.18% and $NEAR's at 9.68% for the day.",
-    "status": "published",
-    "postId": 396076247448355,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/396076247448355?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "9c8288cfeac7c729",
-      "sourceSnapshot": [
-        {
-          "symbol": "ZECUSDT",
-          "cashtag": "$ZEC",
-          "lastPrice": 839.03,
-          "priceChangePercent": 1.231,
-          "last24hRangePct": 9.178456074276246,
-          "avgRangePct": 15.81418585252344,
-          "ratio": 0.5803938413188471
-        },
-        {
-          "symbol": "NEARUSDT",
-          "cashtag": "$NEAR",
-          "lastPrice": 2.974,
-          "priceChangePercent": 7.442,
-          "last24hRangePct": 9.683927370544728,
-          "avgRangePct": 13.071944655169458,
-          "ratio": 0.7408176538381458
-        }
-      ],
-      "sourceFetchedAt": "2026-12-06T20:38:21.023Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
