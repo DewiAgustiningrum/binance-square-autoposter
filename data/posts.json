@@ -1,5 +1,54 @@
 [
   {
+    "id": "f91683a0-52d3-45d0-8394-354c902c9afb",
+    "date": "2026-12-25T23:01:09.102Z",
+    "theme": "morning-brief",
+    "text": "$BTC slipped to $49,984, up 1.74% in 24 h. It bounced between $49,005 and $50,704, a 3.40% swing, and hauled the most USDT volume, about $1.22 B.\n\n$ETH jumped to $1,591, up 2.02%, the biggest absolute move. Its range hit $1,555-$1,626, a 4.42% spread, the widest of the three.\n\n$BNB nudged to $468.30, +1.21%. It traded from $461.7 to $476, a 3.05% band, and logged roughly $40.7 M in quote volume.\n\nAll three closed higher, with $BTC leading USDT turnover at $1,215,980,273.",
+    "status": "published",
+    "postId": 402835332087411,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/402835332087411?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "e1d391352a7b9e23",
+      "sourceSnapshot": [
+        {
+          "symbol": "BTCUSDT",
+          "cashtag": "$BTC",
+          "lastPrice": 49984.21,
+          "priceChangePercent": 1.737,
+          "highPrice": 50704.68,
+          "lowPrice": 49005.46,
+          "volume": 24433.54576,
+          "quoteVolume": 1215980273.0031676
+        },
+        {
+          "symbol": "ETHUSDT",
+          "cashtag": "$ETH",
+          "lastPrice": 1591.24,
+          "priceChangePercent": 2.022,
+          "highPrice": 1625.73,
+          "lowPrice": 1555.47,
+          "volume": 327287.461,
+          "quoteVolume": 518781058.278161
+        },
+        {
+          "symbol": "BNBUSDT",
+          "cashtag": "$BNB",
+          "lastPrice": 468.3,
+          "priceChangePercent": 1.21,
+          "highPrice": 476,
+          "lowPrice": 461.7,
+          "volume": 87013.693,
+          "quoteVolume": 40709946.76138
+        }
+      ],
+      "sourceFetchedAt": "2026-12-25T23:01:08.410Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "8c51ea94-5e4b-433e-8499-90c81ac4a6d7",
     "date": "2026-12-25T14:04:41.044Z",
     "theme": "leaders-laggards",
@@ -1373,30 +1422,6 @@
         }
       ],
       "sourceFetchedAt": "2026-12-08T18:40:06.938Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "1e3476b2-5f3a-4039-b6fb-f2b2db7649fc",
-    "date": "2026-12-08T02:12:08.838Z",
-    "theme": "relative-strength",
-    "text": "$ETH slipped 1.58% against $BTC, now sitting at 0.0305 BTC. Meanwhile $BTC nudged up 0.47% in the last 24 h. The median alt in the most-traded basket dropped 1.14%, so $BTC is ahead of the typical alt. That median covers 19 coins. Bottom line: $BTC outperformed the alt median while $ETH lost ground versus $BTC.",
-    "status": "published",
-    "postId": 396512172635068,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/396512172635068?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "f7dc8ae1a8b8c060",
-      "sourceSnapshot": {
-        "ethBtcPrice": 0.0305,
-        "ethBtcChangePercent": -1.581,
-        "btcChangePercent": 0.465,
-        "altsMedianChangePercent": -1.135,
-        "altsCount": 19
-      },
-      "sourceFetchedAt": "2026-12-08T02:12:08.164Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
