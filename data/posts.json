@@ -1,5 +1,33 @@
 [
   {
+    "id": "2448951d-8046-4b40-a4b9-d0ac4d86e816",
+    "date": "2026-12-26T06:04:52.661Z",
+    "theme": "breakout-watch",
+    "text": "$CATI jumped around a lot today, swinging roughly three times its normal daily range. The 24-hour spread hit about 38%, while it usually sits near 12% over the past week. That's a much wider move than you'd expect. The token closed the session at $0.0529.",
+    "status": "published",
+    "postId": 402939467776203,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/402939467776203?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "bedbbb38c6650947",
+      "sourceSnapshot": [
+        {
+          "symbol": "CATIUSDT",
+          "cashtag": "$CATI",
+          "lastPrice": 0.0529,
+          "priceChangePercent": 18.212,
+          "last24hRangePct": 37.60635280771413,
+          "avgRangePct": 12.214105781584504,
+          "ratio": 3.0789280427236942
+        }
+      ],
+      "sourceFetchedAt": "2026-12-26T06:04:52.152Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "f91683a0-52d3-45d0-8394-354c902c9afb",
     "date": "2026-12-25T23:01:09.102Z",
     "theme": "morning-brief",
@@ -1376,52 +1404,6 @@
         }
       ],
       "sourceFetchedAt": "2026-12-10T03:14:09.725Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "c267e22b-8743-44e7-a6f8-bec85d8d49c8",
-    "date": "2026-12-08T18:40:08.127Z",
-    "theme": "tokenized-stocks",
-    "text": "$NVDAB is holding near $130.98, up 0.76% on the day. The tokenized stock nudged from a low of 128.87 to a high of 134.69, and it pulled in the biggest 24-hour USDT volume at 63,574,830.\n\n$TSLAB slipped to $358.3, down 2.31%. It swung between 352.3 and 370.89, marking the largest absolute price move among the three.\n\n$SNDKB fell to $88.99, a 2.23% drop. Its 24-hour range was the widest at 9.11%, trading between 86.08 and 94.19 with 9,421,581 USDT changing hands.",
-    "status": "published",
-    "postId": 396754980132582,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/396754980132582?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "977403fb7104aaae",
-      "sourceSnapshot": [
-        {
-          "cashtag": "$NVDAB",
-          "name": "Nvidia",
-          "lastPriceUSDT": 130.98,
-          "priceChangePercent": 0.762,
-          "highPrice": 134.69,
-          "lowPrice": 128.87,
-          "volumeUSDT": 63574830
-        },
-        {
-          "cashtag": "$SNDKB",
-          "name": "Sandisk",
-          "lastPriceUSDT": 88.99,
-          "priceChangePercent": -2.23,
-          "highPrice": 94.19,
-          "lowPrice": 86.08,
-          "volumeUSDT": 9421581
-        },
-        {
-          "cashtag": "$TSLAB",
-          "name": "Tesla",
-          "lastPriceUSDT": 358.3,
-          "priceChangePercent": -2.307,
-          "highPrice": 370.89,
-          "lowPrice": 352.3,
-          "volumeUSDT": 3957827
-        }
-      ],
-      "sourceFetchedAt": "2026-12-08T18:40:06.938Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
