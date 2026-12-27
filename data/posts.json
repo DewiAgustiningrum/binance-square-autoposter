@@ -1,5 +1,82 @@
 [
   {
+    "id": "096b6bb4-d406-49e1-9138-5b5fa9a9775f",
+    "date": "2026-12-27T22:24:05.777Z",
+    "theme": "leaders-laggards",
+    "text": "$BIGTIME surged 25.31% to 0.00505 USDT, flashing a high of 0.009. $HOME jumped 19.793% and is sitting at 0.00926 USDT, barely missing its 0.00953 peak. Meanwhile $PEPE slipped 1.823% to 0.00000377 USDT, low of 0.00000372.",
+    "status": "published",
+    "postId": 403534014903392,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/403534014903392?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "baac7528567b615c",
+      "sourceSnapshot": {
+        "leaders": [
+          {
+            "symbol": "BIGTIMEUSDT",
+            "cashtag": "$BIGTIME",
+            "lastPrice": 0.00505,
+            "priceChangePercent": 25.31,
+            "highPrice": 0.009,
+            "lowPrice": 0.00403,
+            "quoteVolume": 9583436.35362
+          },
+          {
+            "symbol": "HOMEUSDT",
+            "cashtag": "$HOME",
+            "lastPrice": 0.00926,
+            "priceChangePercent": 19.793,
+            "highPrice": 0.00953,
+            "lowPrice": 0.00728,
+            "quoteVolume": 10186581.29478
+          },
+          {
+            "symbol": "SAHARAUSDT",
+            "cashtag": "$SAHARA",
+            "lastPrice": 0.00451,
+            "priceChangePercent": 13.889,
+            "highPrice": 0.00517,
+            "lowPrice": 0.00389,
+            "quoteVolume": 9972484.54684
+          }
+        ],
+        "laggards": [
+          {
+            "symbol": "PEPEUSDT",
+            "cashtag": "$PEPE",
+            "lastPrice": 0.00000377,
+            "priceChangePercent": -1.823,
+            "highPrice": 0.00000388,
+            "lowPrice": 0.00000372,
+            "quoteVolume": 8382593.27592122
+          },
+          {
+            "symbol": "ADAUSDT",
+            "cashtag": "$ADA",
+            "lastPrice": 0.1251,
+            "priceChangePercent": -1.341,
+            "highPrice": 0.1283,
+            "lowPrice": 0.1243,
+            "quoteVolume": 8537450.4534
+          },
+          {
+            "symbol": "STRKUSDT",
+            "cashtag": "$STRK",
+            "lastPrice": 0.0603,
+            "priceChangePercent": -0.904,
+            "highPrice": 0.06767,
+            "lowPrice": 0.05932,
+            "quoteVolume": 19694235.079306
+          }
+        ]
+      },
+      "sourceFetchedAt": "2026-12-27T22:24:05.157Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "6dcc2248-4d35-404d-be55-eb063c3412c3",
     "date": "2026-12-27T13:29:23.536Z",
     "theme": "quiet-movers",
@@ -1324,83 +1401,6 @@
         }
       ],
       "sourceFetchedAt": "2026-12-13T04:34:58.035Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "f90bf411-2665-4bc6-9ecd-02631e749455",
-    "date": "2026-12-12T09:41:58.461Z",
-    "theme": "leaders-laggards",
-    "text": "$PREDICT jumped 174.8% to $0.80 on 62.6 M USDT volume, a one-day outlier. $SOXLB rose 15.2% to $34.29 with 67.6 M USDT traded, holding near its high of $34.75. Meanwhile $NEAR slipped 1.7% to $2.55 on 31.6 M USDT volume, staying close to the low of $2.50.",
-    "status": "published",
-    "postId": 398038299683576,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/398038299683576?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "bc25d21a57ad3b28",
-      "sourceSnapshot": {
-        "leaders": [
-          {
-            "symbol": "PREDICTUSDT",
-            "cashtag": "$PREDICT",
-            "lastPrice": 0.797,
-            "priceChangePercent": 174.828,
-            "highPrice": 0.96,
-            "lowPrice": 0.29,
-            "quoteVolume": 62630816.43457
-          },
-          {
-            "symbol": "SOXLBUSDT",
-            "cashtag": "$SOXLB",
-            "lastPrice": 34.29,
-            "priceChangePercent": 15.183,
-            "highPrice": 34.75,
-            "lowPrice": 29.6,
-            "quoteVolume": 67551981.44142
-          },
-          {
-            "symbol": "EDENUSDT",
-            "cashtag": "$EDEN",
-            "lastPrice": 0.12026,
-            "priceChangePercent": 14.034,
-            "highPrice": 0.12632,
-            "lowPrice": 0.07762,
-            "quoteVolume": 29209141.684814
-          }
-        ],
-        "laggards": [
-          {
-            "symbol": "NEARUSDT",
-            "cashtag": "$NEAR",
-            "lastPrice": 2.547,
-            "priceChangePercent": -1.698,
-            "highPrice": 2.649,
-            "lowPrice": 2.498,
-            "quoteVolume": 31580342.2324
-          },
-          {
-            "symbol": "XRPUSDT",
-            "cashtag": "$XRP",
-            "lastPrice": 0.7799,
-            "priceChangePercent": -0.038,
-            "highPrice": 0.7853,
-            "lowPrice": 0.7604,
-            "quoteVolume": 90089765.93479
-          },
-          {
-            "symbol": "TRXUSDT",
-            "cashtag": "$TRX",
-            "lastPrice": 0.2703,
-            "priceChangePercent": 0.185,
-            "highPrice": 0.2703,
-            "lowPrice": 0.2675,
-            "quoteVolume": 32706010.5361
-          }
-        ]
-      },
-      "sourceFetchedAt": "2026-12-12T09:41:57.516Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
