@@ -1,5 +1,51 @@
 [
   {
+    "id": "6dcc2248-4d35-404d-be55-eb063c3412c3",
+    "date": "2026-12-27T13:29:23.536Z",
+    "theme": "quiet-movers",
+    "text": "$ZEC is sitting at $806.5, its 24-hour swing only about 3.1% versus a typical 12.7% move. That's roughly 75% tighter than usual, so the price barely budged.\n\n$NEAR held steady around $2.226, carving a 2.25% range today compared with its 7-day average of 7.4%. That's about a 70% compression, meaning the token was much tighter than normal.\n\n$XRP barely shifted, ending the day at $0.806 with a 1.64% range versus the usual 4.87%, around 66% tighter, another clear case of a very narrow window.\n\nAll three tokens moved in a much tighter band than they normally do.",
+    "status": "published",
+    "postId": 403402605276901,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/403402605276901?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "bd4d71857200ffc3",
+      "sourceSnapshot": [
+        {
+          "symbol": "ZECUSDT",
+          "cashtag": "$ZEC",
+          "lastPrice": 806.5,
+          "priceChangePercent": -0.653,
+          "last24hRangePct": 3.08741475511469,
+          "avgRangePct": 12.684813061300089,
+          "ratio": 0.2433945806055305
+        },
+        {
+          "symbol": "NEARUSDT",
+          "cashtag": "$NEAR",
+          "lastPrice": 2.226,
+          "priceChangePercent": -0.179,
+          "last24hRangePct": 2.2461814914645024,
+          "avgRangePct": 7.392241495867361,
+          "ratio": 0.3038566167948155
+        },
+        {
+          "symbol": "XRPUSDT",
+          "cashtag": "$XRP",
+          "lastPrice": 0.806,
+          "priceChangePercent": 0,
+          "last24hRangePct": 1.637717121588088,
+          "avgRangePct": 4.870006304681034,
+          "ratio": 0.3362864479279872
+        }
+      ],
+      "sourceFetchedAt": "2026-12-27T13:29:22.825Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "8ba26b7b-4cf9-42ae-8bd3-db41624b6987",
     "date": "2026-12-27T05:54:24.773Z",
     "theme": "tokenized-stocks",
@@ -1355,52 +1401,6 @@
         ]
       },
       "sourceFetchedAt": "2026-12-12T09:41:57.516Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "e5481752-a51a-4fd6-b014-df7c3c7067eb",
-    "date": "2026-12-10T22:57:10.792Z",
-    "theme": "quiet-movers",
-    "text": "$BNB slipped to $440.45 and its 24-hour swing was about 57% tighter than its usual week-long range.\n\n$ETH dropped to $1,450.67, moving in a band roughly 56% narrower than normal.\n\n$XRP sat at $0.7821, its daily window about 55% tighter than the past seven days.",
-    "status": "published",
-    "postId": 397525940102107,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/397525940102107?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "b0853742df8285b3",
-      "sourceSnapshot": [
-        {
-          "symbol": "BNBUSDT",
-          "cashtag": "$BNB",
-          "lastPrice": 440.45,
-          "priceChangePercent": -3.647,
-          "last24hRangePct": 4.615733908502665,
-          "avgRangePct": 10.848746849780001,
-          "ratio": 0.42546240339235736
-        },
-        {
-          "symbol": "ETHUSDT",
-          "cashtag": "$ETH",
-          "lastPrice": 1450.67,
-          "priceChangePercent": -3.974,
-          "last24hRangePct": 4.826735232685586,
-          "avgRangePct": 11.052284289008488,
-          "ratio": 0.4367183386230646
-        },
-        {
-          "symbol": "XRPUSDT",
-          "cashtag": "$XRP",
-          "lastPrice": 0.7821,
-          "priceChangePercent": -4.025,
-          "last24hRangePct": 4.871499808208672,
-          "avgRangePct": 10.832563171138014,
-          "ratio": 0.44970887602928206
-        }
-      ],
-      "sourceFetchedAt": "2026-12-10T22:57:10.051Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
