@@ -1,5 +1,51 @@
 [
   {
+    "id": "8ba26b7b-4cf9-42ae-8bd3-db41624b6987",
+    "date": "2026-12-27T05:54:24.773Z",
+    "theme": "tokenized-stocks",
+    "text": "$NVDAB nudged up 0.908% to 141.14 USDT, hitting a high of 141.56 and a low of 139.86. The 24h range was about 1.20% and it smashed the volume clock with 1,904,931 USDT traded.\n\n$MUB barely budged, up 0.135% at 756.37 USDT. Its swing was tight, just 0.40% between a high of 757.37 and a low of 754.38, with 134,353 USDT changing hands.\n\n$CBRSB slipped a touch, up 0.278% to 129.63 USDT. The token's range sat at 0.46%, moving between 129.71 and 129.11, and it saw 11,387 USDT in volume.",
+    "status": "published",
+    "postId": 403290789913257,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/403290789913257?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "f6ab7dbb2f2e2734",
+      "sourceSnapshot": [
+        {
+          "cashtag": "$MUB",
+          "name": "Micron",
+          "lastPriceUSDT": 756.37,
+          "priceChangePercent": 0.135,
+          "highPrice": 757.37,
+          "lowPrice": 754.38,
+          "volumeUSDT": 134353
+        },
+        {
+          "cashtag": "$NVDAB",
+          "name": "Nvidia",
+          "lastPriceUSDT": 141.14,
+          "priceChangePercent": 0.908,
+          "highPrice": 141.56,
+          "lowPrice": 139.86,
+          "volumeUSDT": 1904931
+        },
+        {
+          "cashtag": "$CBRSB",
+          "name": "Cerebras",
+          "lastPriceUSDT": 129.63,
+          "priceChangePercent": 0.278,
+          "highPrice": 129.71,
+          "lowPrice": 129.11,
+          "volumeUSDT": 11387
+        }
+      ],
+      "sourceFetchedAt": "2026-12-27T05:54:24.105Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "2448951d-8046-4b40-a4b9-d0ac4d86e816",
     "date": "2026-12-26T06:04:52.661Z",
     "theme": "breakout-watch",
@@ -1355,55 +1401,6 @@
         }
       ],
       "sourceFetchedAt": "2026-12-10T22:57:10.051Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "e7ca43fe-99e3-4b89-94d5-f0bfda5c94ea",
-    "date": "2026-12-10T03:14:10.625Z",
-    "theme": "morning-brief",
-    "text": "$ETH jumped to $1,480.63, up 4.5% and led the pack with the biggest 24h move. Its range hit $1402.65-$1541.74, a 9.39% swing, the widest of the three.\n\n$BTC sat at $48,911.85, +3.84% after hitting $51,100.24 and touching $46,830.64, an 8.73% spread. It also hauled the most USDT volume, about $2.14 billion.\n\n$BNB nudged to $450.57, +1.81% while drifting between $440.17 and $467, a 5.95% band.\n\n$BTC traded $2.138 billion in quote volume over the last day.",
-    "status": "published",
-    "postId": 397235205415720,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/397235205415720?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "462a64dc204fba56",
-      "sourceSnapshot": [
-        {
-          "symbol": "BTCUSDT",
-          "cashtag": "$BTC",
-          "lastPrice": 48911.85,
-          "priceChangePercent": 3.836,
-          "highPrice": 51100.24,
-          "lowPrice": 46830.64,
-          "volume": 43112.58487,
-          "quoteVolume": 2138246078.2178378
-        },
-        {
-          "symbol": "ETHUSDT",
-          "cashtag": "$ETH",
-          "lastPrice": 1480.63,
-          "priceChangePercent": 4.502,
-          "highPrice": 1541.74,
-          "lowPrice": 1402.65,
-          "volume": 542189.2605,
-          "quoteVolume": 803663228.367089
-        },
-        {
-          "symbol": "BNBUSDT",
-          "cashtag": "$BNB",
-          "lastPrice": 450.57,
-          "priceChangePercent": 1.812,
-          "highPrice": 467,
-          "lowPrice": 440.17,
-          "volume": 211556.216,
-          "quoteVolume": 96277949.20435
-        }
-      ],
-      "sourceFetchedAt": "2026-12-10T03:14:09.725Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
