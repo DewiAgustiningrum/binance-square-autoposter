@@ -1,5 +1,29 @@
 [
   {
+    "id": "8f52c0f9-a811-4399-8a24-f0db942251df",
+    "date": "2026-12-28T22:35:56.058Z",
+    "theme": "relative-strength",
+    "text": "$ETH is nudging up against $BTC, +0.282% in the last 24 h, now sitting at 0.03203 BTC per coin. Meanwhile $BTC slipped -1.884%, so it's lagging the median alt in the basket, which dropped only -1.182% across 19 tokens. In other words, the typical alt outperformed Bitcoin, while ETH is gaining a tiny edge on BTC itself.",
+    "status": "published",
+    "postId": 403890818049641,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/403890818049641?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "b93b677989427489",
+      "sourceSnapshot": {
+        "ethBtcPrice": 0.03203,
+        "ethBtcChangePercent": 0.282,
+        "btcChangePercent": -1.884,
+        "altsMedianChangePercent": -1.182,
+        "altsCount": 19
+      },
+      "sourceFetchedAt": "2026-12-28T22:35:55.433Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "096b6bb4-d406-49e1-9138-5b5fa9a9775f",
     "date": "2026-12-27T22:24:05.777Z",
     "theme": "leaders-laggards",
@@ -1373,34 +1397,6 @@
         "leadership": "alts-ahead"
       },
       "sourceFetchedAt": "2026-12-13T21:50:00.681Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "75943f28-4c7f-4178-b64c-7587d6196c36",
-    "date": "2026-12-13T04:34:58.861Z",
-    "theme": "breakout-watch",
-    "text": "$EDEN swung hard today, covering a range that's more than twice its normal 7-day spread. The token dropped 15.58% and is now sitting at $0.07705. That's a 78.7% daily swing versus the usual 36.7% range.",
-    "status": "published",
-    "postId": 398316747588021,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/398316747588021?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "d98516063aeec61c",
-      "sourceSnapshot": [
-        {
-          "symbol": "EDENUSDT",
-          "cashtag": "$EDEN",
-          "lastPrice": 0.07705,
-          "priceChangePercent": -15.58,
-          "last24hRangePct": 78.69086195722619,
-          "avgRangePct": 36.68153923768477,
-          "ratio": 2.1452442725299585
-        }
-      ],
-      "sourceFetchedAt": "2026-12-13T04:34:58.035Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
