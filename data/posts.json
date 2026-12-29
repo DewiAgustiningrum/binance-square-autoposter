@@ -1,5 +1,33 @@
 [
   {
+    "id": "1702ce47-0d23-412b-9e69-c9015c95faa2",
+    "date": "2026-12-29T20:03:43.082Z",
+    "theme": "breakout-watch",
+    "text": "$HYPE swung about twice its usual daily range, trading a 9.23% spread in the last 24 hours versus the typical 4.4% swing. The token dropped 5.48% and settled at $64.56. That's a much wider move than we've seen this week.",
+    "status": "published",
+    "postId": 404207304527014,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/404207304527014?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "b0e0f22889183dae",
+      "sourceSnapshot": [
+        {
+          "symbol": "HYPEUSDT",
+          "cashtag": "$HYPE",
+          "lastPrice": 64.56,
+          "priceChangePercent": -5.476,
+          "last24hRangePct": 9.230292705590845,
+          "avgRangePct": 4.399634174642318,
+          "ratio": 2.097968226265369
+        }
+      ],
+      "sourceFetchedAt": "2026-12-29T20:03:42.532Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "8f52c0f9-a811-4399-8a24-f0db942251df",
     "date": "2026-12-28T22:35:56.058Z",
     "theme": "relative-strength",
@@ -1370,33 +1398,6 @@
         }
       ],
       "sourceFetchedAt": "2026-12-14T14:21:42.573Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "802e3841-50a9-4822-b82d-a5a24633bcda",
-    "date": "2026-12-13T21:50:01.397Z",
-    "theme": "market-regime",
-    "text": "$BTC slipped 0.28% while most alts jumped. 79% of the 19 tracked coins were up, only 21% down. The median alt rose about 1.14%, so the typical alt held up better than $BTC. Their average 24-hour range was 4.97%.\n\nOverall it felt like a broad rally on the alt side, with $BTC the laggard. The numbers say it was a clear up-move for the alt crowd and a modest dip for Bitcoin.",
-    "status": "published",
-    "postId": 398571119274046,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/398571119274046?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "f220252d4066bdf4",
-      "sourceSnapshot": {
-        "btcChangePercent": -0.28,
-        "altsMedianChangePercent": 1.14,
-        "altsCount": 19,
-        "breadthUpPct": 79,
-        "breadthDownPct": 21,
-        "medianRangePct": 4.97,
-        "direction": "broad-up",
-        "leadership": "alts-ahead"
-      },
-      "sourceFetchedAt": "2026-12-13T21:50:00.681Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
