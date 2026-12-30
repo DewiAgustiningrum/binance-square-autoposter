@@ -1,5 +1,51 @@
 [
   {
+    "id": "6c21a69c-57db-4002-8d64-ee69bdfc3364",
+    "date": "2026-12-30T19:39:30.257Z",
+    "theme": "tokenized-stocks",
+    "text": "$CBRSB slipped to 113.8 USDT, down 4.45% in the last 24 h. Its 6.56% range was the widest, swinging from a high of 120.95 USDT to a low of 113.49 USDT.\n\nNvidia's token $NVDAB is still the heavyweight on volume, moving 23,439,091 USDT. It's 135.49 USDT now, a 3.104% drop, with a 4.38% 24 h range between 141.41 USDT and 135.48 USDT.\n\nMicron's $MUB held near 696.61 USDT, down 2.673% and trading in a 3.84% band from 721.99 USDT to 695.21 USDT, with 2,864,755 USDT changing hands.\n\nLargest absolute price move belongs to $CBRSB.",
+    "status": "published",
+    "postId": 404555247136208,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/404555247136208?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "8e23ce643386d62f",
+      "sourceSnapshot": [
+        {
+          "cashtag": "$CBRSB",
+          "name": "Cerebras",
+          "lastPriceUSDT": 113.8,
+          "priceChangePercent": -4.45,
+          "highPrice": 120.95,
+          "lowPrice": 113.49,
+          "volumeUSDT": 446326
+        },
+        {
+          "cashtag": "$NVDAB",
+          "name": "Nvidia",
+          "lastPriceUSDT": 135.49,
+          "priceChangePercent": -3.104,
+          "highPrice": 141.41,
+          "lowPrice": 135.48,
+          "volumeUSDT": 23439091
+        },
+        {
+          "cashtag": "$MUB",
+          "name": "Micron",
+          "lastPriceUSDT": 696.61,
+          "priceChangePercent": -2.673,
+          "highPrice": 721.99,
+          "lowPrice": 695.21,
+          "volumeUSDT": 2864755
+        }
+      ],
+      "sourceFetchedAt": "2026-12-30T19:39:29.519Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "1702ce47-0d23-412b-9e69-c9015c95faa2",
     "date": "2026-12-29T20:03:43.082Z",
     "theme": "breakout-watch",
@@ -1349,55 +1395,6 @@
         }
       ],
       "sourceFetchedAt": "2026-12-16T08:39:40.458Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "9f4502b0-a748-46ad-a875-3e7a1a9aef0e",
-    "date": "2026-12-14T14:21:43.592Z",
-    "theme": "daily-recap",
-    "text": "$BTC slipped to $46,844, down 2.11% after hitting a high of $48,164 and a low of $46,666. That 3.20% swing was the widest of the three and the biggest absolute move, with 830,453,209.19 USDT changing hands.\n\n$ETH drifted around $1,456, down 1.57% on the day. It peaked at $1,490.31 and found a floor at $1,445.07, a 3.11% range, while 366,200,564.50 USDT traded.\n\n$BNB gave a little ground, closing at $446.96, off 0.85%. The token's 24-hour band was $452.35-$443.62 (1.95% range) and it moved 39,614,318.02 USDT in volume.",
-    "status": "published",
-    "postId": 398814840400992,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/398814840400992?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "cd59b970b0a40a97",
-      "sourceSnapshot": [
-        {
-          "symbol": "BTCUSDT",
-          "cashtag": "$BTC",
-          "lastPrice": 46844.05,
-          "priceChangePercent": -2.111,
-          "highPrice": 48164.16,
-          "lowPrice": 46666,
-          "volume": 17487.49761,
-          "quoteVolume": 830453209.1926975
-        },
-        {
-          "symbol": "ETHUSDT",
-          "cashtag": "$ETH",
-          "lastPrice": 1456.73,
-          "priceChangePercent": -1.571,
-          "highPrice": 1490.31,
-          "lowPrice": 1445.07,
-          "volume": 248755.0392,
-          "quoteVolume": 366200564.50185
-        },
-        {
-          "symbol": "BNBUSDT",
-          "cashtag": "$BNB",
-          "lastPrice": 446.96,
-          "priceChangePercent": -0.845,
-          "highPrice": 452.35,
-          "lowPrice": 443.62,
-          "volume": 88456.203,
-          "quoteVolume": 39614318.01645
-        }
-      ],
-      "sourceFetchedAt": "2026-12-14T14:21:42.573Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
