@@ -1,5 +1,32 @@
 [
   {
+    "id": "bf7b457f-bf7d-404e-a4f8-c47332464413",
+    "date": "2026-12-31T19:56:12.061Z",
+    "theme": "market-regime",
+    "text": "$BTC jumped 2.01% in the last 24 h. Most alts were up, 58% rose while 37% fell, so the move was mixed but still a clear majority higher. The median alt gained 1.14%, basically in line with $BTC's gain. Typical alt volatility was an 8.47% high-low range. So the day was a broad-based rally with $BTC leading the charge, while alts followed close behind and showed a decent spread.",
+    "status": "published",
+    "postId": 404913245465648,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/404913245465648?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "293351ee8b74ea0d",
+      "sourceSnapshot": {
+        "btcChangePercent": 2.01,
+        "altsMedianChangePercent": 1.14,
+        "altsCount": 19,
+        "breadthUpPct": 58,
+        "breadthDownPct": 37,
+        "medianRangePct": 8.47,
+        "direction": "mixed",
+        "leadership": "in-line"
+      },
+      "sourceFetchedAt": "2026-12-31T19:56:11.465Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "ca4241ca-0de4-44a4-918b-34de976fd50b",
     "date": "2026-12-31T06:38:39.530Z",
     "theme": "relative-strength",
@@ -1305,83 +1332,6 @@
         }
       ],
       "sourceFetchedAt": "2026-12-17T13:19:06.020Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "04a70e3f-2caa-45eb-8a56-23122cba5c31",
-    "date": "2026-12-16T21:10:10.333Z",
-    "theme": "leaders-laggards",
-    "text": "$SOXLB jumped 18.86% to $36.3, trading between $29.2 and $37.12 with over 41 M USDT volume. Meanwhile $STRK slipped 13.6% to $0.0385, barely moving above $0.0383 and under $0.0453 on 17.9 M USDT traded. $XRP also fell, down 3.78% to $0.7281, its range tightening around $0.715-$0.758 on the highest volume of the three at 75.5 M USDT.",
-    "status": "published",
-    "postId": 399623008637121,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/399623008637121?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "9805b3f068cd0f49",
-      "sourceSnapshot": {
-        "leaders": [
-          {
-            "symbol": "SOXLBUSDT",
-            "cashtag": "$SOXLB",
-            "lastPrice": 36.3,
-            "priceChangePercent": 18.861,
-            "highPrice": 37.12,
-            "lowPrice": 29.2,
-            "quoteVolume": 41171813.22391
-          },
-          {
-            "symbol": "EDENUSDT",
-            "cashtag": "$EDEN",
-            "lastPrice": 0.05914,
-            "priceChangePercent": 5.683,
-            "highPrice": 0.0698,
-            "lowPrice": 0.0487,
-            "quoteVolume": 25204212.671316
-          },
-          {
-            "symbol": "PEPEUSDT",
-            "cashtag": "$PEPE",
-            "lastPrice": 0.00000362,
-            "priceChangePercent": 4.323,
-            "highPrice": 0.00000367,
-            "lowPrice": 0.00000345,
-            "quoteVolume": 28547866.82779839
-          }
-        ],
-        "laggards": [
-          {
-            "symbol": "STRKUSDT",
-            "cashtag": "$STRK",
-            "lastPrice": 0.03849,
-            "priceChangePercent": -13.603,
-            "highPrice": 0.04534,
-            "lowPrice": 0.03829,
-            "quoteVolume": 17957208.4385175
-          },
-          {
-            "symbol": "NEARUSDT",
-            "cashtag": "$NEAR",
-            "lastPrice": 2.216,
-            "priceChangePercent": -6.261,
-            "highPrice": 2.379,
-            "lowPrice": 2.119,
-            "quoteVolume": 50600430.3452
-          },
-          {
-            "symbol": "XRPUSDT",
-            "cashtag": "$XRP",
-            "lastPrice": 0.7281,
-            "priceChangePercent": -3.78,
-            "highPrice": 0.7581,
-            "lowPrice": 0.7152,
-            "quoteVolume": 75472971.48173
-          }
-        ]
-      },
-      "sourceFetchedAt": "2026-12-16T21:10:09.345Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
