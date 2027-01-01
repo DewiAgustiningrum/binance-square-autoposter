@@ -1,5 +1,33 @@
 [
   {
+    "id": "4de3d939-8ef3-43df-a275-c1e4b312783e",
+    "date": "2027-01-01T19:56:58.611Z",
+    "theme": "breakout-watch",
+    "text": "$NEAR jumped about 7% to $2.682, and the price swung roughly 38% wider than its usual daily range. Its 24-hour range hit 10.33%, well above the 7.48% average you'd expect.",
+    "status": "published",
+    "postId": 405267330353006,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/405267330353006?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "8a3efe3324f236d5",
+      "sourceSnapshot": [
+        {
+          "symbol": "NEARUSDT",
+          "cashtag": "$NEAR",
+          "lastPrice": 2.682,
+          "priceChangePercent": 7.066,
+          "last24hRangePct": 10.328113348247582,
+          "avgRangePct": 7.475189627495654,
+          "ratio": 1.3816523543774926
+        }
+      ],
+      "sourceFetchedAt": "2027-01-01T19:56:58.107Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "3433132b-ed4a-40f9-b10a-22b1f2ca7129",
     "date": "2027-01-01T07:05:45.508Z",
     "theme": "leaders-laggards",
@@ -1314,55 +1342,6 @@
         }
       ],
       "sourceFetchedAt": "2026-12-18T05:31:16.146Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "5a58598f-b897-45a5-9547-dd99e45f1582",
-    "date": "2026-12-17T22:11:07.918Z",
-    "theme": "morning-brief",
-    "text": "$BTC bounced to $45,826.78, up 4.14% in 24 h. It swung between $43,762.17 and $46,493.32, a 5.96% range, and pumped the most USDT volume at about $1.26 billion.\n\n$ETH surged to $1,488.12, climbing 10.13%. The coin's price danced from $1,350.01 up to $1,508.54, a 10.65% swing, the widest of the three, and it posted the biggest absolute move.\n\n$BNB nudged higher to $445, gaining 3.87%. Its 24 h band ran $428-$447.8, a 4.45% spread, and it moved about $61.45 million in USDT.",
-    "status": "published",
-    "postId": 399991884297445,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/399991884297445?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "3a6091adbaf363f2",
-      "sourceSnapshot": [
-        {
-          "symbol": "BTCUSDT",
-          "cashtag": "$BTC",
-          "lastPrice": 45826.78,
-          "priceChangePercent": 4.137,
-          "highPrice": 46493.32,
-          "lowPrice": 43762.17,
-          "volume": 27720.44504,
-          "quoteVolume": 1258044305.8155973
-        },
-        {
-          "symbol": "ETHUSDT",
-          "cashtag": "$ETH",
-          "lastPrice": 1488.12,
-          "priceChangePercent": 10.13,
-          "highPrice": 1508.54,
-          "lowPrice": 1350.01,
-          "volume": 450538.3096,
-          "quoteVolume": 647768409.610694
-        },
-        {
-          "symbol": "BNBUSDT",
-          "cashtag": "$BNB",
-          "lastPrice": 445,
-          "priceChangePercent": 3.865,
-          "highPrice": 447.8,
-          "lowPrice": 428,
-          "volume": 140746.634,
-          "quoteVolume": 61450622.36206
-        }
-      ],
-      "sourceFetchedAt": "2026-12-17T22:11:07.066Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
