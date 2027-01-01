@@ -1,5 +1,82 @@
 [
   {
+    "id": "3433132b-ed4a-40f9-b10a-22b1f2ca7129",
+    "date": "2027-01-01T07:05:45.508Z",
+    "theme": "leaders-laggards",
+    "text": "$PUMP nudged up 1.74% to $0.003634, trading solid volume around 16.4 M USDT. $HYPE barely budged, +0.4% and holding near $70.35 with 57 M USDT changing hands. Meanwhile $HOME took a hit, down 13.8% to $0.01018 on 26.4 M USDT volume.",
+    "status": "published",
+    "postId": 405077795907402,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/405077795907402?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "498630b94614e166",
+      "sourceSnapshot": {
+        "leaders": [
+          {
+            "symbol": "PUMPUSDT",
+            "cashtag": "$PUMP",
+            "lastPrice": 0.003634,
+            "priceChangePercent": 1.736,
+            "highPrice": 0.003886,
+            "lowPrice": 0.003531,
+            "quoteVolume": 16375807.719004
+          },
+          {
+            "symbol": "HYPEUSDT",
+            "cashtag": "$HYPE",
+            "lastPrice": 70.35,
+            "priceChangePercent": 0.4,
+            "highPrice": 71.88,
+            "lowPrice": 69.31,
+            "quoteVolume": 57240235.84188
+          },
+          {
+            "symbol": "NVDABUSDT",
+            "cashtag": "$NVDAB",
+            "lastPrice": 135.49,
+            "priceChangePercent": -0.529,
+            "highPrice": 136.74,
+            "lowPrice": 134.08,
+            "quoteVolume": 21946656.66425
+          }
+        ],
+        "laggards": [
+          {
+            "symbol": "HOMEUSDT",
+            "cashtag": "$HOME",
+            "lastPrice": 0.01018,
+            "priceChangePercent": -13.802,
+            "highPrice": 0.01205,
+            "lowPrice": 0.00762,
+            "quoteVolume": 26413988.5381
+          },
+          {
+            "symbol": "WLDUSDT",
+            "cashtag": "$WLD",
+            "lastPrice": 0.2349,
+            "priceChangePercent": -7.882,
+            "highPrice": 0.2589,
+            "lowPrice": 0.2213,
+            "quoteVolume": 22028216.73431
+          },
+          {
+            "symbol": "STRKUSDT",
+            "cashtag": "$STRK",
+            "lastPrice": 0.07927,
+            "priceChangePercent": -4.655,
+            "highPrice": 0.08478,
+            "lowPrice": 0.07336,
+            "quoteVolume": 37234063.7189577
+          }
+        ]
+      },
+      "sourceFetchedAt": "2027-01-01T07:05:44.992Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "bf7b457f-bf7d-404e-a4f8-c47332464413",
     "date": "2026-12-31T19:56:12.061Z",
     "theme": "market-regime",
@@ -1286,52 +1363,6 @@
         }
       ],
       "sourceFetchedAt": "2026-12-17T22:11:07.066Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "87227eba-d016-49ee-9b4c-2e0b1755384d",
-    "date": "2026-12-17T13:19:06.820Z",
-    "theme": "breakout-watch",
-    "text": "$ETH is swinging hard, its 24-hour range was about twice its usual daily width, ending around $1445.04 and up 5.2%.\n\n$PEPE got a noticeable bounce too, trading in a band roughly 78% wider than normal; it's sitting at $0.00000384 after a 6.4% gain.\n\n$NVDAB also broke out of its typical range, moving about 68% beyond its average spread and finishing at $129.21 with a 6.3% rise.\n\nAll three saw daily swings well above their week-long averages.",
-    "status": "published",
-    "postId": 399861135148442,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/399861135148442?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "dca948b656434a15",
-      "sourceSnapshot": [
-        {
-          "symbol": "ETHUSDT",
-          "cashtag": "$ETH",
-          "lastPrice": 1445.04,
-          "priceChangePercent": 5.218,
-          "last24hRangePct": 9.845402203399214,
-          "avgRangePct": 4.912168437535172,
-          "ratio": 2.0042883969873477
-        },
-        {
-          "symbol": "PEPEUSDT",
-          "cashtag": "$PEPE",
-          "lastPrice": 0.00000384,
-          "priceChangePercent": 6.371,
-          "last24hRangePct": 10.937500000000007,
-          "avgRangePct": 6.136303355383353,
-          "ratio": 1.7824249171782853
-        },
-        {
-          "symbol": "NVDABUSDT",
-          "cashtag": "$NVDAB",
-          "lastPrice": 129.21,
-          "priceChangePercent": 6.346,
-          "last24hRangePct": 9.472217922922145,
-          "avgRangePct": 5.630480379615503,
-          "ratio": 1.6823107948684457
-        }
-      ],
-      "sourceFetchedAt": "2026-12-17T13:19:06.020Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
