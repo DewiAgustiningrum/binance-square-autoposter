@@ -1,5 +1,51 @@
 [
   {
+    "id": "8299e75f-a679-4d09-8ba0-8723db23f549",
+    "date": "2027-01-02T06:37:03.286Z",
+    "theme": "tokenized-stocks",
+    "text": "$TSLAB slipped to 386.44 USDT, down 1.717% from its high of 395.2. Volume sat around 870 k USDT, so not a flood.\n\n$CBRSB took the biggest hit, dropping 3.669% to 107.38 USDT. Its 24-hour swing hit 3.89% of the price, the widest of the three, with about 116 k USDT changing hands.\n\n$NVDAB held near the top of the pack at 131.74 USDT, down 2.789% after peaking at 135.99. It moved the most USDT overall, roughly 13.7 million, in the last day.",
+    "status": "published",
+    "postId": 405424635568432,
+    "shareLink": "https://app.binance.com/uni-qr/cpos/405424635568432?r=HDVH95ZN&l=id",
+    "meta": {
+      "sourceHash": "d1af67d72c733f70",
+      "sourceSnapshot": [
+        {
+          "cashtag": "$TSLAB",
+          "name": "Tesla",
+          "lastPriceUSDT": 386.44,
+          "priceChangePercent": -1.717,
+          "highPrice": 395.2,
+          "lowPrice": 386.26,
+          "volumeUSDT": 870838
+        },
+        {
+          "cashtag": "$CBRSB",
+          "name": "Cerebras",
+          "lastPriceUSDT": 107.38,
+          "priceChangePercent": -3.669,
+          "highPrice": 111.56,
+          "lowPrice": 107.38,
+          "volumeUSDT": 116342
+        },
+        {
+          "cashtag": "$NVDAB",
+          "name": "Nvidia",
+          "lastPriceUSDT": 131.74,
+          "priceChangePercent": -2.789,
+          "highPrice": 135.99,
+          "lowPrice": 131.56,
+          "volumeUSDT": 13718430
+        }
+      ],
+      "sourceFetchedAt": "2027-01-02T06:37:02.703Z",
+      "promptVersion": "2.0",
+      "provider": "groq",
+      "model": "openai/gpt-oss-120b",
+      "validatorVersion": "2.0"
+    }
+  },
+  {
     "id": "4de3d939-8ef3-43df-a275-c1e4b312783e",
     "date": "2027-01-01T19:56:58.611Z",
     "theme": "breakout-watch",
@@ -1296,52 +1342,6 @@
         }
       ],
       "sourceFetchedAt": "2026-12-18T12:55:13.650Z",
-      "promptVersion": "2.0",
-      "provider": "groq",
-      "model": "openai/gpt-oss-120b",
-      "validatorVersion": "2.0"
-    }
-  },
-  {
-    "id": "5e9a0917-6a21-41cd-ae7f-6d3a768770a4",
-    "date": "2026-12-18T05:31:16.797Z",
-    "theme": "tokenized-stocks",
-    "text": "$NVDAB jumped 5.416% to 133.32 USDT, hitting a high of 138.8 USDT and pulling back to 126.34 USDT. The 24h volume topped the list at 58,730,175 USDT.\n\n$MUB slipped 1.913% down to 799.19 USDT, trading between 862.65 USDT and 782.65 USDT. Its range was the widest at about 10 % of price, with 10,060,499 USDT changing hands.\n\n$CRCLB inched up 0.78% to 42.62 USDT, low-high band 42.2-45.06 USDT and 9,007,973 USDT traded.\n\n$NVDAB moved the most in absolute price change.",
-    "status": "published",
-    "postId": 400100055430775,
-    "shareLink": "https://app.binance.com/uni-qr/cpos/400100055430775?r=HDVH95ZN&l=id",
-    "meta": {
-      "sourceHash": "fc32295062c1c3bb",
-      "sourceSnapshot": [
-        {
-          "cashtag": "$MUB",
-          "name": "Micron",
-          "lastPriceUSDT": 799.19,
-          "priceChangePercent": -1.913,
-          "highPrice": 862.65,
-          "lowPrice": 782.65,
-          "volumeUSDT": 10060499
-        },
-        {
-          "cashtag": "$NVDAB",
-          "name": "Nvidia",
-          "lastPriceUSDT": 133.32,
-          "priceChangePercent": 5.416,
-          "highPrice": 138.8,
-          "lowPrice": 126.34,
-          "volumeUSDT": 58730175
-        },
-        {
-          "cashtag": "$CRCLB",
-          "name": "Circle",
-          "lastPriceUSDT": 42.62,
-          "priceChangePercent": 0.78,
-          "highPrice": 45.06,
-          "lowPrice": 42.2,
-          "volumeUSDT": 9007973
-        }
-      ],
-      "sourceFetchedAt": "2026-12-18T05:31:16.146Z",
       "promptVersion": "2.0",
       "provider": "groq",
       "model": "openai/gpt-oss-120b",
